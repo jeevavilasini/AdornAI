@@ -1,0 +1,667 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AdornAI | The styling studio</title>
+<meta name="description" content="AdornAI — discover jewellery that complements your outfit, occasion and personal style.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --cream:#faf8f2; --paper:#fffdf9; --white:#fff;
+  --ink:#1f1c17; --ink-soft:#403b33; --muted:#736c60;
+  --gold:#a5885a; --gold-lt:#c8ac7c; --btn:#b09471; --btn-dk:#947954;
+  --line:#e8e0d0; --line-2:#f0eade;
+  --serif:"Cormorant Garamond",Georgia,"Times New Roman",serif;
+  --sans:"Inter",system-ui,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;min-height:100vh;color:var(--ink);font:15px/1.65 var(--sans);
+  background:
+    radial-gradient(1100px 640px at 50% -8%, #f2e2bf, rgba(242,226,191,0) 62%),
+    linear-gradient(158deg,#dcc496 0%,#cba66b 52%,#bb9253 100%);
+  padding:clamp(12px,2.6vw,42px);
+  -webkit-font-smoothing:antialiased;
+}
+a{color:inherit;text-decoration:none}
+img{max-width:100%}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.08;margin:0}
+p{margin:0}
+::selection{background:rgba(176,148,113,.35)}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+
+/* ---------- sheet ---------- */
+.sheet{
+  max-width:1440px;margin:0 auto;background:var(--cream);
+  border-radius:clamp(14px,1.6vw,26px);overflow:hidden;
+  box-shadow:0 42px 90px rgba(64,42,14,.34),0 4px 14px rgba(64,42,14,.18);
+}
+
+/* ---------- hero ---------- */
+.hero{
+  display:grid;grid-template-columns:minmax(0,47fr) minmax(0,53fr);
+  min-height:clamp(560px,80vh,820px);
+  background:var(--cream);
+}
+.hero-copy{
+  display:flex;flex-direction:column;justify-content:space-between;
+  padding:clamp(26px,3vw,46px) clamp(26px,3.6vw,56px);
+  border-right:1px solid var(--line);
+}
+.brand{display:inline-flex;align-items:center;gap:14px}
+.brand .mark{
+  width:44px;height:44px;border:1.4px solid var(--gold);border-radius:50%;
+  display:grid;place-items:center;color:var(--gold);
+  font:500 21px/1 var(--serif);letter-spacing:.02em;
+  box-shadow:inset 0 0 0 3px var(--cream),inset 0 0 0 4px rgba(165,136,90,.45);
+}
+.brand .wordmark{
+  font:500 21px/1 var(--serif);letter-spacing:.24em;text-transform:uppercase;color:var(--ink);
+}
+.hero-body{padding:clamp(30px,4vh,64px) 0}
+h1{
+  font-size:clamp(40px,4.6vw,68px);font-weight:300;letter-spacing:.015em;
+  text-transform:uppercase;margin:0 0 22px;color:#141210;
+}
+.lede{
+  max-width:46ch;color:var(--ink-soft);font-size:15.5px;font-weight:300;line-height:1.75;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
+
+.btn,.secondary,button{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  padding:14px 30px;border-radius:999px;cursor:pointer;
+  font:500 11px/1 var(--sans);letter-spacing:.18em;text-transform:uppercase;
+  background:var(--btn);color:#fff;border:1px solid transparent;
+  transition:background .25s,color .25s,border-color .25s,transform .25s,box-shadow .25s;
+}
+.btn:hover,button:hover{background:var(--btn-dk);transform:translateY(-1px);box-shadow:0 10px 22px rgba(120,95,55,.28)}
+.btn-ghost,.secondary{background:transparent;color:#8b7452;border-color:#cdb98f}
+.btn-ghost:hover,.secondary:hover{background:rgba(176,148,113,.12);color:var(--btn-dk);border-color:var(--btn);box-shadow:none}
+button:disabled{opacity:.45;pointer-events:none}
+a.btn:hover{color:#fff}
+
+.scroll-cue{display:inline-flex;align-items:center;gap:14px;color:var(--muted);
+  font-size:10.5px;letter-spacing:.26em;text-transform:uppercase}
+.scroll-cue .cue{
+  width:34px;height:34px;border:1px solid var(--gold-lt);border-radius:50%;
+  display:grid;place-items:center;transition:background .3s,border-color .3s;
+}
+.scroll-cue .cue i{width:5px;height:5px;border-radius:50%;background:var(--gold);display:block}
+.scroll-cue:hover .cue{background:rgba(176,148,113,.14);border-color:var(--gold)}
+.scroll-cue:hover{color:var(--gold)}
+
+.hero-visual{display:flex;flex-direction:column;min-width:0;background:var(--white)}
+.topnav{
+  display:flex;align-items:center;justify-content:flex-end;gap:clamp(16px,2.2vw,34px);
+  padding:0 clamp(18px,2.4vw,36px);min-height:66px;background:var(--white);
+  border-bottom:1px solid var(--line);flex-wrap:wrap;
+}
+.topnav a{
+  font-size:11px;font-weight:500;letter-spacing:.19em;text-transform:uppercase;
+  color:#2a2620;padding:6px 0;position:relative;transition:color .25s;
+}
+.topnav a::after{
+  content:"";position:absolute;left:0;right:100%;bottom:0;height:1px;
+  background:var(--gold);transition:right .3s;
+}
+.topnav a:hover{color:var(--gold)}
+.topnav a:hover::after{right:0}
+.topnav .bag{display:inline-flex;align-items:center;padding:4px}
+.topnav .bag svg{width:19px;height:19px;stroke:#2a2620;fill:none;stroke-width:1.4;transition:stroke .25s}
+.topnav .bag:hover svg{stroke:var(--gold)}
+
+.hero-photo{position:relative;flex:1;min-height:340px;overflow:hidden;background:#e6d8c3}
+.hero-photo>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 42%}
+.quote{
+  position:absolute;right:clamp(16px,2vw,34px);bottom:clamp(16px,2vw,34px);
+  width:min(330px,72%);margin:0;padding:18px 22px 16px;
+  background:rgba(255,253,247,.9);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+  border:1px solid rgba(255,255,255,.75);border-radius:14px;
+  box-shadow:0 18px 40px rgba(40,28,10,.22);
+}
+.quote p{font-size:14.5px;line-height:1.55;color:#37322b;font-weight:300}
+.quote figcaption{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-top:12px}
+.quote .who{font-size:13.5px;font-weight:500;color:#1f1c17}
+.quote .stars{color:#c8a055;font-size:13px;letter-spacing:.14em}
+
+/* ---------- page sections ---------- */
+.page{padding:clamp(38px,4.6vw,74px) clamp(22px,4vw,68px) clamp(30px,3vw,50px);background:var(--cream)}
+.section{scroll-margin-top:30px}
+.section+.section{border-top:1px solid var(--line);margin-top:clamp(40px,5vw,74px);padding-top:clamp(36px,4.4vw,64px)}
+.sec-head{margin-bottom:clamp(22px,2.6vw,36px)}
+.eyebrow{
+  display:block;font-size:10.5px;letter-spacing:.3em;text-transform:uppercase;
+  color:var(--gold);margin-bottom:14px;font-weight:500;
+}
+.section h2{font-size:clamp(30px,3.4vw,46px);font-weight:300;letter-spacing:.02em;text-transform:uppercase;color:#171410}
+.subhead{font-size:26px;margin:34px 0 18px;color:#171410}
+.muted{color:var(--muted);font-size:13.5px;font-weight:300}
+.status{min-height:24px;font-size:13.5px;margin-top:14px;color:var(--gold);font-weight:500}
+.ai-card{
+  display:flex;gap:14px;align-items:flex-start;
+  background:linear-gradient(135deg,#fdfaf3,#f6f0e3);
+  border:1px solid var(--line);border-radius:16px;padding:16px 20px;
+}
+.ai-dot{width:9px;height:9px;border-radius:50%;background:var(--gold);flex:none;margin-top:8px;box-shadow:0 0 0 4px rgba(165,136,90,.18);animation:pulse 2.4s ease-out infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 9px rgba(165,136,90,.05)}}
+.ai-label{display:block;font-size:9.5px;letter-spacing:.26em;text-transform:uppercase;color:var(--gold);font-weight:600;margin-bottom:6px}
+.ai-card .status{margin:0;min-height:0;font-weight:400;color:var(--ink-soft);font-size:13.5px;line-height:1.6}
+.reading{font-size:13.5px;color:var(--ink-soft)}
+.reading:empty{display:none}
+.reading strong{color:var(--ink);font-weight:500;letter-spacing:.03em}
+.refine{width:100%;background:var(--cream);border:1px solid var(--line);border-radius:16px;padding:0 18px}
+.refine>summary{list-style:none;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:15px 0;font-size:10.5px;letter-spacing:.18em}
+.refine>summary::-webkit-details-marker{display:none}
+.refine>summary::after{content:"＋";font-size:16px;letter-spacing:0;color:var(--gold);transition:transform .25s}
+.refine[open]>summary::after{content:"–"}
+.refine>.fields{margin-top:4px;padding-bottom:4px}
+.refine .actions{margin-top:16px;padding-bottom:18px}
+
+.panel{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+  gap:clamp(24px,3vw,46px);background:var(--paper);
+  border:1px solid var(--line);border-radius:20px;
+  padding:clamp(20px,2.6vw,38px);
+}
+.panel-col{min-width:0;display:flex;flex-direction:column;gap:16px;align-items:flex-start}
+.panel-col>*{width:100%}
+.panel-col button,.panel-col .btn{width:auto}
+.actions{display:flex;gap:12px;flex-wrap:wrap;align-items:center;width:100%}
+
+.drop{
+  min-height:330px;width:100%;display:grid;place-items:center;
+  border:1px dashed #cbb68e;border-radius:16px;cursor:pointer;text-align:center;
+  background:linear-gradient(160deg,#f7f2e7,#f2ecdf);
+  transition:border-color .3s,background .3s;padding:22px;
+}
+.drop:hover,.drop:focus-visible{border-color:var(--gold);background:linear-gradient(160deg,#f9f5ec,#f4efe3)}
+.drop #preview{display:grid;gap:8px;justify-items:center;color:var(--ink-soft)}
+.drop .drop-plus{font-size:34px;color:var(--gold-lt);line-height:1}
+.drop strong{font-weight:500;letter-spacing:.04em}
+.drop img{max-height:290px;max-width:100%;object-fit:contain;border-radius:10px}
+.palette{display:flex;gap:10px;margin-top:4px;flex-wrap:wrap}
+.swatch{width:46px;height:46px;border-radius:50%;border:1px solid rgba(0,0,0,.09);box-shadow:inset 0 0 0 3px rgba(255,255,255,.55)}
+
+.fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px}
+label{display:block;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);font-weight:500}
+select,input[type=number],input[type=text],input:not([type]),textarea,#searchQuery,#stylistQuery{
+  width:100%;margin-top:8px;padding:13px 15px;font:400 14.5px/1.5 var(--sans);
+  color:var(--ink);background:var(--white);border:1px solid var(--line);border-radius:11px;
+  transition:border-color .25s,box-shadow .25s;
+}
+select:focus,input:focus,textarea:focus{
+  outline:none;border-color:var(--gold);box-shadow:0 0 0 3px rgba(165,136,90,.16);
+}
+#stylistQuery{resize:vertical;min-height:120px}
+#searchQuery{flex:1;min-width:220px;margin-top:0}
+
+.history{display:grid;gap:8px}
+.history p{
+  font-size:13.5px;color:var(--ink-soft);background:var(--cream);
+  border:1px solid var(--line-2);border-left:2px solid var(--gold-lt);
+  border-radius:8px;padding:10px 14px;
+}
+.reply{background:var(--cream);border:1px solid var(--line);border-radius:16px;padding:22px 24px}
+.reply h3{font-size:24px;margin-bottom:10px}
+.reply p{font-size:14px;color:var(--ink-soft);margin-bottom:10px}
+
+.look{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:clamp(18px,2.2vw,28px);margin-bottom:20px}
+.look h3{font-size:24px;margin-bottom:6px}
+.look>p{font-size:13px;color:var(--muted);margin-bottom:16px;letter-spacing:.06em}
+.look .grid{grid-template-columns:repeat(auto-fit,minmax(160px,1fr))}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(232px,1fr));gap:clamp(16px,1.8vw,24px)}
+.product{
+  background:var(--white);border:1px solid var(--line);border-radius:16px;
+  overflow:hidden;position:relative;transition:transform .3s,box-shadow .3s;
+}
+.product:hover{transform:translateY(-4px);box-shadow:0 20px 44px rgba(90,66,30,.14)}
+.product>img{
+  width:100%;aspect-ratio:1;object-fit:contain;background:#f6f1e7;padding:14px;
+  display:block;transition:transform .5s;
+}
+.product:hover>img{transform:scale(1.04)}
+.heart{
+  position:absolute;top:11px;right:11px;width:36px;height:36px;padding:0;
+  border-radius:50%;background:rgba(255,253,247,.94);border:1px solid var(--line);
+  color:var(--gold);font-size:17px;display:grid;place-items:center;
+}
+.heart:hover{background:#fff;border-color:var(--gold);box-shadow:none;transform:none}
+.info{padding:16px 18px 20px}
+.info .eyebrow{margin-bottom:8px;font-size:9.5px;letter-spacing:.2em}
+.info h3{font-size:21px;margin-bottom:6px}
+.info p{font-size:13px;color:var(--muted);margin-top:6px}
+.info .price{font-size:15px;color:var(--ink-soft);letter-spacing:.05em;font-weight:500}
+details{font-size:13px;margin-top:10px;color:var(--muted)}
+summary{cursor:pointer;color:var(--gold);font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;padding:4px 0}
+details div{display:flex;align-items:center;gap:8px;font-size:12px;margin-top:6px}
+progress{width:110px;height:5px;accent-color:var(--gold);border:0}
+.filters{display:flex;gap:10px;flex-wrap:wrap;margin:20px 0 26px}
+.filters button{padding:9px 20px;font-size:10.5px}
+.search-row{margin-bottom:4px}
+.search-row .btn,.search-row button{padding:13px 26px}
+
+footer{
+  background:#221e19;color:#c6bcab;padding:26px clamp(22px,4vw,68px);
+  text-align:center;font-size:12.5px;letter-spacing:.08em;
+}
+footer details{margin-top:12px}
+footer summary{color:var(--gold-lt)}
+footer p{color:#a89d8c;font-size:12.5px}
+
+/* ---------- visual search sheet ---------- */
+.drop-hint{font-size:12.5px;color:var(--muted);line-height:1.65;margin-top:-2px}
+.chip-btn{margin-top:10px;padding:9px 18px;font-size:10.5px;border-radius:999px;background:transparent;border:1px solid var(--gold-lt);color:var(--gold);letter-spacing:.16em;text-transform:uppercase;cursor:pointer}
+.chip-btn:hover{background:rgba(176,148,113,.16);color:var(--btn-dk);box-shadow:none;transform:none}
+.sec-sub{margin-top:12px;max-width:64ch}
+#lalithaNote{margin-top:18px;font-size:12px}
+a.product{display:block;color:inherit;text-decoration:none}
+.ext{display:inline-flex;align-items:center;gap:6px;margin-top:10px;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);font-weight:600}
+.product .live{display:inline-block;width:6px;height:6px;border-radius:50%;background:#7fae6b;margin-right:6px}
+
+.xsheet{position:fixed;inset:0;z-index:60;display:flex;align-items:flex-end;justify-content:center;pointer-events:none}
+.xsheet[hidden]{display:none}
+.xsheet-scrim{position:absolute;inset:0;background:rgba(32,24,10,.46);backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px);opacity:0;transition:opacity .35s}
+.xsheet.open .xsheet-scrim{opacity:1}
+.xsheet-panel{
+  position:relative;width:min(1120px,calc(100% - 20px));max-height:84vh;overflow-y:auto;
+  background:rgba(255,253,247,.97);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);
+  border:1px solid rgba(255,255,255,.85);border-bottom:0;border-radius:24px 24px 0 0;
+  box-shadow:0 -24px 70px rgba(48,32,8,.38);padding:22px clamp(16px,3vw,34px) 34px;
+  transform:translateY(46px);opacity:0;pointer-events:auto;
+  transition:transform .5s cubic-bezier(.16,.84,.28,1),opacity .4s ease;
+}
+.xsheet.open .xsheet-panel{transform:translateY(0);opacity:1}
+.xs-head{display:flex;justify-content:space-between;gap:16px;align-items:flex-start;border-bottom:1px solid var(--line);padding-bottom:16px}
+.xs-kicker{display:block;font-size:10px;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);font-weight:600}
+.xs-head h3{font-size:clamp(21px,2.6vw,30px);font-weight:300;text-transform:uppercase;letter-spacing:.03em;margin-top:9px;color:#171410}
+.xs-close{flex:none;width:40px;height:40px;padding:0;border-radius:50%;border:1px solid var(--line);background:#fff;font-size:23px;line-height:1;color:var(--muted);cursor:pointer;transition:.25s}
+.xs-close:hover{border-color:var(--gold);color:var(--gold);transform:rotate(90deg)}
+.xs-chips{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0 2px}
+.xs-chips button{padding:9px 18px;border-radius:999px;border:1px solid var(--line);background:#fff;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-soft);cursor:pointer;transition:.22s}
+.xs-chips button:hover{border-color:var(--gold-lt);color:var(--gold)}
+.xs-chips button.active{background:var(--btn);border-color:var(--btn);color:#fff}
+.xs-block{margin-top:24px}
+.xs-explain{margin-top:14px;font-size:13.5px;line-height:1.65;color:var(--ink-soft);background:linear-gradient(135deg,#fdfaf3,#f6f0e3);border:1px solid var(--line);border-left:3px solid var(--gold);border-radius:12px;padding:13px 17px}
+.xs-explain:empty{display:none}
+.pick-block{margin-top:26px}
+.match{font-size:12px;color:var(--gold);font-weight:500;letter-spacing:.06em;margin-top:7px}
+.xs-block-head{display:flex;justify-content:space-between;align-items:baseline;gap:14px;flex-wrap:wrap;margin-bottom:13px;font-size:10.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);font-weight:600}
+.xs-block-head a{color:var(--gold);letter-spacing:.12em;transition:.2s}
+.xs-block-head a:hover{color:var(--btn-dk)}
+.xs-query{text-transform:none;letter-spacing:.03em;color:var(--ink-soft);font-weight:500}
+.xs-row{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(176px,206px);gap:14px;overflow-x:auto;padding-bottom:12px;scroll-snap-type:x mandatory;scrollbar-width:thin}
+.xs-row>.product{scroll-snap-align:start}
+.xs-row .product .info{padding:13px 14px 16px}
+.xs-row .product .info h3{font-size:18px}
+.xs-sites{display:grid;grid-template-columns:repeat(auto-fill,minmax(196px,1fr));gap:12px}
+.xs-site{display:flex;flex-direction:column;gap:5px;padding:15px 17px;border:1px solid var(--line);border-radius:15px;background:#fff;transition:.25s}
+.xs-site:hover{border-color:var(--gold);transform:translateY(-3px);box-shadow:0 14px 30px rgba(90,66,30,.14)}
+.xs-site b{font-weight:500;font-size:15px;color:var(--ink)}
+.xs-site span{font-size:11.5px;color:var(--muted)}
+.xs-site i{font-style:normal;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin-top:3px}
+
+/* ---------- reveal on scroll ---------- */
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .75s ease,transform .75s cubic-bezier(.2,.72,.2,1)}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}.xsheet-panel{transition:none}}
+
+/* ---------- responsive ---------- */
+@media(max-width:960px){
+  .hero{grid-template-columns:1fr;min-height:0}
+  .hero-copy{border-right:0;border-bottom:1px solid var(--line);gap:34px}
+  .hero-body{padding:26px 0 8px}
+  .hero-photo{min-height:420px}
+  .topnav{justify-content:flex-start;min-height:58px;gap:18px}
+}
+@media(max-width:640px){
+  body{padding:8px}
+  .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+  .panel{padding:16px}
+  .quote{width:calc(100% - 24px);right:12px;bottom:12px}
+  .brand .wordmark{font-size:17px;letter-spacing:.2em}
+  .topnav a{font-size:10px;letter-spacing:.13em}
+  .hero-photo{min-height:340px}
+  .info{padding:12px 12px 16px}
+  .info h3{font-size:18px}
+  .heart{width:32px;height:32px;font-size:15px}
+}
+
+/* Refined studio and correctly framed reference photography. */
+body{font-size:16px;background:#e8dfcf}
+.hero{min-height:690px}.hero-photo{min-height:520px;background:#d3bba0}
+.ring-portrait{position:absolute;inset:0;width:100%;height:100%;display:block}
+.hero-caption{position:absolute;left:28px;right:28px;bottom:26px;padding:20px 24px;background:rgba(31,28,23,.82);color:#fff;border-radius:4px}
+.hero-caption span{font-size:12px;letter-spacing:.18em;color:#ecd9b3}.hero-caption p{font:400 32px/1.1 var(--serif);margin-top:8px}
+.btn,button,.secondary{font-size:14px;letter-spacing:.05em;line-height:1.3}.btn,button{background:#705737}.secondary,.btn-ghost{background:transparent;color:#705737}
+.topnav a,.eyebrow,.xs-block-head{font-size:13px;letter-spacing:.08em}.lede{font-size:17px}.status,.muted,.xs-explain{font-size:14px}
+.product{border-radius:14px;box-shadow:0 6px 22px #40352208}.product img{object-fit:contain;background:#fff}.info h3{line-height:1.25}
+.styling-summary{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin:20px 0}.styling-summary article{background:#fffdf9;border:1px solid var(--line);border-radius:12px;padding:18px}.styling-summary p{font-size:14px;margin-top:8px}.outfit-choice{display:grid;gap:8px;margin:16px 0;font-weight:500}.outfit-choice select{width:100%;padding:12px}.amazon-edit{padding:28px;margin:32px 0;background:#f1ece2;border:1px solid #d8c9af;border-radius:20px}.amazon-edit h2{font-size:36px}.amazon-edit .sec-head{margin-bottom:22px}
+.shopping-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}.shopping-card{background:#fffdf9;border:1px solid #dfd3bf;border-radius:12px;padding:20px;display:flex;flex-direction:column;gap:12px}.shopping-card h3{font-size:25px}.shopping-card p{font-size:14px;color:var(--ink-soft)}.shopping-card a{color:#705737;text-decoration:underline;text-underline-offset:4px;margin-top:auto}.shopping-card button{padding:10px 14px}
+#amazonStatus{margin:18px 0}.amazon-edit>.muted{margin-top:16px}input,select,textarea{font-size:16px}progress{accent-color:#705737}
+@media(max-width:960px){.hero{min-height:0}.shopping-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.hero-photo{height:480px;min-height:0}}
+@media(max-width:540px){.hero-photo{height:390px}.amazon-edit{padding:16px}.shopping-grid{grid-template-columns:1fr}.hero-caption p{font-size:27px}.hero-actions .btn{width:100%}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+.shopping-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.shopping-card{min-width:0;padding:20px}.shopping-photos{min-height:190px}.reference-grid,.online-photo-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.reference-product{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:white}.reference-product img,.shopping-photos .product img{display:block;width:100%;aspect-ratio:1;object-fit:contain;background:white}.reference-product>div{padding:12px}.reference-product h4{margin:0;font-size:15px;line-height:1.4}.reference-product span,.photo-source{font-size:13px;color:var(--muted);line-height:1.5}.photo-source{margin:0 0 10px}.store-searches a{display:block;padding:8px 0}.image-unavailable{display:grid;place-items:center;aspect-ratio:1;background:#eee8de;color:#635c50;font-size:14px;text-align:center}.shopping-photos .info h3{font-size:19px}.shopping-photos .info{padding:12px}
+@media(max-width:700px){.shopping-grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="sheet">
+
+  <section class="hero">
+    <div class="hero-copy">
+      <a class="brand" href="#">
+        <span class="mark">A</span>
+        <span class="wordmark">AdornAI</span>
+      </a>
+
+      <div class="hero-body">
+        <h1>Dress beautifully.<br>Adorn thoughtfully.</h1>
+        <p class="lede">Discover jewellery that complements your outfit, occasion and personal style. Curated by a fashion compatibility engine.</p>
+        <div class="hero-actions">
+          <a class="btn" href="#studio">Style my outfit</a>
+          <a class="btn btn-ghost" href="#collection">Explore jewellery</a>
+        </div>
+      </div>
+
+      <a class="scroll-cue" href="#studio">
+        <span class="cue"><i></i></span>
+        Scroll to discover
+      </a>
+    </div>
+
+    <div class="hero-visual">
+      <nav class="topnav">
+        <a href="#studio">Styling studio</a>
+        <a href="#stylist">AI stylist</a>
+        <a href="#collection">Collection</a>
+        <a href="#lalitha">Lalitha</a>
+        <a href="#collection" id="savedLink">Saved (0)</a>
+        <a class="bag" href="#collection" aria-label="View saved pieces">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8h12l1 12H5L6 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+        </a>
+      </nav>
+
+      <div class="hero-photo">
+        <svg class="ring-portrait" viewBox="632 158 562 440" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Close-up of a hand wearing a sculptural gold ring"><image href="/static/ring.jpeg" width="1264" height="848"/></svg>
+        <div class="hero-caption"><span>THE FINISHING TOUCH</span><p>A little detail.<br>A look that’s yours.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <main class="page">
+
+    <section id="studio" class="section">
+      <div class="sec-head">
+        <span class="eyebrow">01 / Your outfit</span>
+        <h2>Find your signature look</h2>
+      </div>
+      <div class="panel">
+        <div class="panel-col">
+          <div class="drop" id="drop" tabindex="0" role="button">
+            <div id="preview">
+              <span class="drop-plus">＋</span>
+              <strong>Drop your outfit here</strong>
+              <span class="muted">or click to choose an image · max 8 MB</span>
+            </div>
+          </div>
+          <p class="drop-hint">Use a clear photo with the outfit centred. We sample its colours and combine them with your styling preferences.</p>
+          <input type="file" id="file" accept="image/*" hidden>
+          <div class="palette" id="palette"></div><label class="outfit-choice">Sample colours from<select id="imageFocus"><option value="outfit">Centred outfit</option><option value="top">Top / upper garment</option><option value="bottom">Trousers / skirt</option><option value="whole">Whole image / close-up</option></select></label><p class="muted">If the swatches show skin or background, change the sampled region or upload a crop of the garment.</p>
+        </div>
+        <div class="panel-col">
+          <p id="aiState" class="muted"></p>
+          <div class="ai-card">
+            <span class="ai-dot"></span>
+            <div>
+              <span class="ai-label">AI stylist</span>
+              <p id="status" role="status" class="status">Add an outfit photo, confirm the style and occasion, and get a coordinated jewellery edit.</p>
+              <button id="xsOpen" class="chip-btn" hidden>Open visual matches</button>
+            </div>
+          </div>
+          <label class="outfit-choice" for="outfitStyle">Outfit style<select id="outfitStyle"><option value="unknown">Automatic (requires vision)</option><option value="modern">Western / modern</option><option value="traditional">Traditional / ethnic</option><option value="minimal">Minimal</option></select></label><p class="muted">Choose the outfit style to guide your matches. Colour alone cannot distinguish Western and traditional clothing.</p><p id="profile" class="reading"></p>
+          <p id="advice" class="xs-explain" style="margin-top:0"></p>
+          <details class="refine" open>
+            <summary>Your occasion, neckline and budget</summary>
+            <div class="fields" id="fields"></div>
+            <div class="actions"><button id="recommend">Update suggestions</button></div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section id="results" class="section" hidden>
+      <div class="sec-head">
+        <span class="eyebrow">02 / Curated for you</span>
+        <h2>Complete the look</h2>
+      </div>
+      <p class="xs-explain" id="recognitionState" role="status"></p><p class="xs-explain" id="resAdvice"></p><div id="stylingSummary" class="styling-summary"></div>
+      <section class="amazon-edit" aria-labelledby="amazonTitle"><div class="sec-head"><span class="eyebrow">Online shopping discovery</span><h2 id="amazonTitle">Find jewellery across stores</h2><p>See jewellery photos by category. Online listings load automatically; clearly labelled local examples remain visible when stores are unavailable.</p></div><div id="amazonSuggestions" class="shopping-grid"></div><p id="amazonStatus" role="status"></p><div id="amazonProducts" class="grid"></div><p class="muted">Search suggestions are styling ideas. Retrieved listings show Amazon’s published details; confirm materials, prices and availability before buying.</p></section>
+<details id="localMatches"><summary>Optional: matches from the small local demo catalogue</summary>
+      <div id="looks"></div><div class="actions"><button id="anotherEdit" class="secondary">Show another edit</button><button id="resetEdit" class="secondary" hidden>Reset excluded pieces</button></div><p class="muted" id="editNote"></p>
+
+      <div class="pick-block">
+        <div class="xs-block-head"><span>More necklaces · highest compatibility first</span></div>
+        <div id="resChains" class="grid"></div>
+      </div>
+      <div class="pick-block">
+        <div class="xs-block-head"><span>More earrings · highest compatibility first</span></div>
+        <div id="resEarrings" class="grid"></div>
+      </div>
+      <div class="pick-block"><div class="xs-block-head"><span>More rings · highest compatibility first</span></div><div id="resRings" class="grid"></div></div><h3 class="subhead">Other ornaments · highest compatibility first</h3>
+      <div id="ranked" class="grid"></div>
+</details>
+    </section>
+
+    <section id="stylist" class="section">
+      <div class="sec-head">
+        <span class="eyebrow">Your personal concierge / V5</span>
+        <h2>Tell us what you are wearing.</h2>
+      </div>
+      <div class="panel">
+        <div class="panel-col">
+          <p class="muted">Describe your outfit, occasion and jewellery preferences. No photo required.</p>
+          <textarea id="stylistQuery" rows="4" placeholder="Maroon silk saree for a wedding, minimal gold jewellery under 3000"></textarea>
+          <div class="actions">
+            <button id="ask">Ask my stylist</button>
+            <button id="historyBtn" class="secondary">Recent requests</button>
+          </div>
+          <p id="stylistStatus" role="status" class="status"></p>
+          <div id="history"></div>
+        </div>
+        <div class="panel-col">
+          <div id="stylistReply" class="reply"><p class="muted">Your curated edit will appear here.</p></div>
+        </div>
+      </div>
+      <div id="stylistProducts" class="grid" style="margin-top:24px"></div>
+    </section>
+
+    <section id="collection" class="section">
+      <div class="sec-head">
+        <span class="eyebrow">03 / Explore</span>
+        <h2>Local demo collection</h2>
+        <p class="muted" style="margin-top:12px">A small, fixed demonstration catalogue. Online store searches above cover products beyond this collection.</p>
+      </div>
+      <div class="actions search-row">
+        <input id="searchQuery" placeholder="Search pearl earrings, office jewellery…">
+        <button id="searchBtn">Search</button>
+        <button id="clearSearch" class="secondary">Reset</button>
+      </div>
+      <div class="filters" id="filters"></div>
+      <div id="catalog" class="grid"></div>
+    </section>
+
+    <section id="lalitha" class="section">
+      <div class="sec-head">
+        <span class="eyebrow">04 / Featured store</span>
+        <h2>Sri Lalitha Jewellers</h2>
+        <p class="muted sec-sub">Catalogue listings from lalitha.co.in — every piece opens on the store's own product page.</p>
+      </div>
+      <div id="lalithaGrid" class="grid partner-grid"></div>
+      <p class="muted" id="lalithaNote">Prices as published by the store · external links open in a new tab.</p>
+    </section>
+
+  </main>
+
+  <footer>AdornAI · Independent portfolio prototype · Sample prices, not a retail store.</footer>
+</div>
+
+<div id="xsheet" class="xsheet" hidden>
+  <div class="xsheet-scrim" id="xsScrim"></div>
+  <div class="xsheet-panel" role="dialog" aria-label="Visual jewellery matches">
+    <header class="xs-head">
+      <div>
+        <span class="xs-kicker">Visual match · circle-to-search style</span>
+        <h3 id="xsTitle">Jewellery suggested for your photo</h3>
+      </div>
+      <button class="xs-close" id="xsClose" aria-label="Close suggestions">×</button>
+    </header>
+    <p class="xs-explain" id="xsExplain"></p>
+    <div class="xs-chips" id="xsKeywords" aria-label="Search suggestions"></div>
+
+    <div class="xs-block">
+      <div class="xs-block-head"><span>More necklaces · highest compatibility first</span><a href="#results" id="xsAllLocal">See all matches →</a></div>
+      <div class="xs-row" id="xsChains"></div>
+    </div>
+
+    <div class="xs-block">
+      <div class="xs-block-head"><span>More earrings · highest compatibility first</span></div>
+      <div class="xs-row" id="xsEarrings"></div>
+    </div>
+
+    <div class="xs-block">
+      <div class="xs-block-head"><span>Sri Lalitha Jewellers · live chains &amp; earrings</span><a href="#lalitha" id="xsAllLalitha">All Lalitha pieces →</a></div>
+      <div class="xs-row" id="xsLalitha"></div>
+    </div>
+
+    <div class="xs-block">
+      <div class="xs-block-head"><span>Amazon suggestions for your outfit</span><span class="xs-query" id="xsQuery"></span></div>
+      <div class="xs-row" id="xsAmazon"></div>
+      <p class="muted" id="xsAmazonNote" style="margin-top:8px"></p>
+    </div>
+  </div>
+</div>
+
+<script>
+
+const $=id=>document.getElementById(id), esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));let excludedPieces=new Set(),currentEdit=[];let file,all=[],filter='all',saved=new Set();const options={style:['unknown','traditional','modern','minimal'],occasion:['casual','office','party','festive','wedding'],neckline:['unknown','round','square','high','v_neck'],embellishment:['unknown','light','medium','heavy']};$('fields').innerHTML=Object.entries(options).map(([k,v])=>`<label>${k[0].toUpperCase()+k.slice(1)}<select id="${k}">${v.map(x=>`<option value="${x}">${x.replace('_',' ')}</option>`).join('')}</select></label>`).join('')+'<label>Total budget (₹)<input id="budget" type="number" min="0" value="5000"></label>';const money=n=>'₹'+Number(n).toLocaleString('en-IN');function card(p){return `<article class="product"><img loading="lazy" src="${esc(p.image)}" alt="${esc(p.name)}"><button class="heart" data-save="${esc(p.id)}" aria-label="Toggle favourite">${saved.has(p.id)?'♥':'♡'}</button><div class="info"><span class="eyebrow">${esc(p.category)} · ${p.image.endsWith('.svg')?'Illustration':'Photo'}</span><h3>${esc(p.name)}</h3>${money(p.price)}${p.score!=null?`<p>${p.score}/100 compatibility</p><details><summary>Why it matches</summary>${(p.styling_reasons||[]).map(x=>`<p>${esc(x)}</p>`).join('')}${Object.entries(p.breakdown||{}).map(([k,v])=>`<div>${esc(k)} · ${v}/100<progress max="100" value="${v}"></progress></div>`).join('')}</details>`:''}</div></article>`}function render(){ $('savedLink').textContent=`Saved (${saved.size})`;$('catalog').innerHTML=all.filter(p=>filter==='all'||(filter==='saved'?saved.has(p.id):p.category===filter)).map(card).join('')||'No products in this view.';document.querySelectorAll('[data-save]').forEach(b=>b.textContent=saved.has(b.dataset.save)?'♥':'♡') }document.addEventListener('click',e=>{let b=e.target.closest('[data-save]');if(b){let id=b.dataset.save;saved.has(id)?saved.delete(id):saved.add(id);fetch('/api/favourites/'+encodeURIComponent(id),{method:saved.has(id)?'PUT':'DELETE'}).catch(()=>{$('status').textContent='Could not save favourite.'});render()}});$('savedLink').onclick=()=>{filter='saved';render()};function choose(f){if(!f)return;clearTimeout(rtT);stylingRequest++;shoppingVersion++;shoppingRequest++;amazonRequest++;$('xsheet').hidden=true;$('xsheet').classList.remove('open');delete $('xsheet').dataset.ready;$('xsOpen').hidden=true;if(f.size>8388608){$('status').textContent='Image exceeds 8 MB.';return}file=f;excludedPieces.clear();$('resetEdit').hidden=true;$('results').hidden=true;let img=new Image();img.onload=()=>URL.revokeObjectURL(img.src);img.src=URL.createObjectURL(f);$('preview').replaceChildren(img);$('palette').innerHTML='';$('profile').textContent='';autoStyle()}$('drop').onclick=()=>$('file').click();$('drop').onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();$('file').click()}};$('file').onchange=e=>choose(e.target.files[0]);$('drop').ondragover=e=>e.preventDefault();$('drop').ondrop=e=>{e.preventDefault();choose(e.dataTransfer.files[0])};function paintResults(d){
+ const profile=d.profile||{};if(profile.style)$('profile').textContent=[profile.outfit_type||'Outfit palette',profile.style+' style',profile.occasion,profile.neckline!=='unknown'?profile.neckline?.replace('_',' ')+' neckline':''].filter(Boolean).join(' · ');
+ $('resAdvice').textContent=d.advice||d.explain||'';
+ $('recognitionState').textContent=d.analysis_mode==='vision'?'This upload was analysed by the vision model. Review the suggested details.':d.analysis_mode==='needs_configuration'?'Colour + preference mode: configure GEMINI_API_KEY on the server to enable full outfit recognition for arbitrary uploads.':'The vision service was unavailable. Showing colour + preference search ideas instead.';
+ renderShopping(d.shopping||[],d.products||[]);
+ $('stylingSummary').innerHTML=(d.styling_summary||[]).map(x=>`<article><span class="eyebrow">${esc(x.label)}</span><p>${esc(x.text)}</p></article>`).join('');
+ currentEdit=(d.sets?.[0]?.items||d.products?.slice(0,3)||[]).map(p=>p.id);$('anotherEdit').disabled=!currentEdit.length;$('editNote').textContent=excludedPieces.size?excludedPieces.size+' previously shown pieces excluded for this outfit.':'';
+ const set=(d.sets||[])[0], chosen=new Set((set?.items||[]).map(p=>p.id));
+ $('looks').innerHTML=set?`<article class="look"><h3>Your coordinated edit · ${money(set.price)}</h3><p>${set.score}/100 set compatibility · Necklace + earrings + ring · Total within your budget</p><div class="grid">${set.items.map(card).join('')}</div></article>`:'No complete necklace, earrings and ring set fits this budget. Try increasing the total budget, or explore individual matches below.';
+ const remaining=(d.products||[]).filter(p=>!chosen.has(p.id)).sort((a,b)=>b.score-a.score);
+ for(const [id,category] of [['resChains','necklace'],['resEarrings','earrings'],['resRings','ring']]){
+  $(id).innerHTML=remaining.filter(p=>p.category===category).map(card).join('')||'No additional matches within budget.';
+ }
+ $('ranked').innerHTML=remaining.filter(p=>!['necklace','earrings','ring'].includes(p.category)).map(card).join('')||'No additional ornaments within budget.';
+ $('results').hidden=false;$('results').scrollIntoView({behavior:'smooth'});
+}
+let shoppingVersion=0;
+const productRequests=new Map();
+function referencePhotos(products,category){
+ const kind={Necklace:'necklace',Earrings:'earrings',Ring:'ring',Bracelet:'bracelet'}[category];
+ const items=products.filter(p=>p.category===kind).slice(0,2);
+ return items.length?`<p class="photo-source">Local catalogue examples · reference photos, not Amazon listings</p><div class="reference-grid">${items.map(p=>`<article class="reference-product"><img loading="lazy" src="${esc(p.image)}" alt="${esc(p.name)}"><div><h4>${esc(p.name)}</h4><span>${money(p.price)} · catalogue price</span></div></article>`).join('')}</div>`:'<p class="photo-source">No matching reference photos. Online product images will appear here when retrieved.</p>';
+}
+function renderShopping(suggestions,products=[]){
+ const version=++shoppingVersion;
+ productRequests.clear();
+ $('amazonProducts').innerHTML='';
+ $('amazonSuggestions').innerHTML=suggestions.map((x,i)=>`<article class="shopping-card"><span class="eyebrow">${esc(x.category)} · ${x.source==='vision'?'Image-based brief':'Preference-based idea'}</span><div id="shoppingPhotos${i}" class="shopping-photos">${referencePhotos(products,x.category)}</div><h3>${esc(x.query)}</h3><p>${esc(x.reason)}</p><p>Search budget: ${money(x.budget)}</p><p id="shoppingStatus${i}" role="status" class="photo-source">Looking for online product photos…</p><details class="store-searches"><summary>Browse more stores</summary>${(x.stores||[{name:'Amazon India',url:x.url}]).map(store=>`<a href="${esc(store.url)}" target="_blank" rel="noopener noreferrer">Search ${esc(store.name)}</a>`).join('')}</details><button class="secondary" data-shopping="${i}">Refresh online products</button></article>`).join('');
+ $('amazonSuggestions').onclick=e=>{const b=e.target.closest('[data-shopping]');if(b)fetchShopping(suggestions[Number(b.dataset.shopping)],version,Number(b.dataset.shopping))};
+ $('amazonStatus').textContent='Product photos are grouped by jewellery type. Source labels distinguish retrieved listings from local reference photos.';
+ suggestions.forEach((suggestion,index)=>fetchShopping(suggestion,version,index));
+}
+let shoppingRequest=0;
+async function fetchShopping(suggestion,version,index){
+ const request=++shoppingRequest;productRequests.set(index,request);
+ const status=$('shoppingStatus'+index);
+ if(!status)return;
+ status.textContent='Looking for online product photos…';
+ try{
+  const r=await fetch('/api/amazon?'+new URLSearchParams({q:suggestion.query,budget:suggestion.budget,style:suggestion.style,limit:4}));
+  if(!r.ok)throw Error();
+  const items=await r.json();
+  if(version!==shoppingVersion||productRequests.get(index)!==request)return;
+  const photos=items.filter(p=>p.image&&p.url);
+  if(photos.length)$('shoppingPhotos'+index).innerHTML=`<div class="online-photo-grid">${photos.map(amzCard).join('')}</div>`;
+  status.textContent=photos.length?'Amazon product photos · check current prices and availability on the store.':'Amazon did not return product photos. Any reference photos above are from the local demo catalogue; browse the store links for current products.';
+ }catch(e){
+  if(version===shoppingVersion&&productRequests.get(index)===request)status.textContent='Online photos are unavailable. Any reference photos above are local catalogue examples.';
+ }
+}
+document.addEventListener('error',event=>{
+ const img=event.target;
+ if(img.tagName!=='IMG'||!img.closest('.shopping-photos'))return;
+ const note=document.createElement('div');note.className='image-unavailable';note.textContent='Product image unavailable';img.replaceWith(note);
+},true);
+let stylingRequest=0;
+async function autoStyle(){if(!file)return;const requestId=++stylingRequest;$('recommend').disabled=true;$('anotherEdit').disabled=true;$('results').hidden=true;$('status').textContent='The stylist is reading your outfit…';const data=new FormData();data.append('image',file);data.append('exclude',[...excludedPieces].join(','));data.append('focus',$('imageFocus').value);data.append('budget',($('budget')&&$('budget').value)||5000);data.append('style',$('outfitStyle').value);['occasion','neckline','embellishment'].forEach(k=>data.append(k,$(k).value));try{const r=await fetch('/api/style-image',{method:'POST',body:data});const d=await r.json();if(requestId!==stylingRequest)return;if(!r.ok)throw Error(typeof d.detail==='string'?d.detail:'Could not read that image');$('palette').innerHTML=(d.palette||[]).map(x=>`<div class="swatch" style="background:${esc(x.hex)}" title="${esc(x.hex)} · ${x.share}%"></div>`).join('');const p=d.profile||{};['style','occasion','neckline','embellishment'].forEach(k=>{const el=$(k);if(el&&p[k]!=null&&[...el.options].some(o=>o.value===p[k]))el.value=p[k]});$('profile').innerHTML=`<strong>${esc(p.outfit_type||'Outfit read')}</strong> · ${esc(p.style||'unknown')} style · ${esc(p.occasion||'unknown')}${p.embellishment&&p.embellishment!=='unknown'?' · '+esc(p.embellishment)+' detail':''}`;$('advice').textContent=d.advice||d.explain||'';paintResults(d);showVisual(d);$('status').textContent=(d.analysis_mode==='vision'?'Image-based shopping brief ready.':'Preference-based shopping searches ready. Full image recognition is not active.')}catch(e){$('status').textContent=e.message}finally{if(requestId===stylingRequest){$('recommend').disabled=false;$('anotherEdit').disabled=!currentEdit.length}}}async function request(path){const requestId=++stylingRequest;if(!file){$('status').textContent='Choose an outfit first.';return}let data=new FormData();data.append('image',file);data.append('exclude',[...excludedPieces].join(','));data.append('focus',$('imageFocus').value);Object.keys(options).concat('budget').forEach(k=>data.append(k,$(k).value));$('recommend').disabled=true;$('anotherEdit').disabled=true;$('status').textContent='Working on your outfit…';try{let r=await fetch('/api/'+path,{method:'POST',body:data});let d=await r.json();if(requestId!==stylingRequest)return;if(!r.ok)throw Error(typeof d.detail==='string'?d.detail:'Check your input');$('palette').innerHTML=d.palette.map(x=>`<div class="swatch" style="background:${esc(x.hex)}" title="${esc(x.hex)} · ${x.share}%"></div>`).join('');$('advice').textContent=d.advice||d.explain||'';paintResults(d);showVisual(d);$('status').textContent=(d.analysis_mode==='vision'?'Image-based shopping brief ready.':'Preference-based shopping searches ready. Full image recognition is not active.')}catch(e){$('status').textContent=e.message}finally{if(requestId===stylingRequest){$('recommend').disabled=false;$('anotherEdit').disabled=!currentEdit.length}}}$('anotherEdit').onclick=()=>{currentEdit.forEach(id=>excludedPieces.add(id));$('resetEdit').hidden=false;request('recommend')};$('resetEdit').onclick=()=>{excludedPieces.clear();$('resetEdit').hidden=true;request('recommend')};$('imageFocus').onchange=()=>{excludedPieces.clear();$('resetEdit').hidden=true;if(file)request('recommend')};$('recommend').onclick=()=>request('recommend');$('outfitStyle').onchange=()=>{$('style').value=$('outfitStyle').value;clearTimeout(rtT);if(file)request('recommend')};$('style').addEventListener('change',()=>{$('outfitStyle').value=$('style').value});let rtT;const rt=fn=>{clearTimeout(rtT);rtT=setTimeout(fn,700)};$('budget').addEventListener('input',()=>rt(()=>{if(file)request('recommend')}));['style','occasion','neckline','embellishment'].forEach(k=>{const el=$(k);if(el)el.addEventListener('change',()=>rt(()=>{if(file)request('recommend')}))});fetch('/api/catalog').then(r=>r.json()).then(p=>{all=p;$('filters').innerHTML=['all',...new Set(p.map(x=>x.category)),'saved'].map(x=>`<button class="secondary" data-filter="${esc(x)}">${esc(x)}</button>`).join('');$('filters').onclick=e=>{if(e.target.dataset.filter){filter=e.target.dataset.filter;render()}};render()});fetch('/api/config').then(r=>r.json()).then(d=>$('aiState').textContent=d.note||(d.vision?'AI key configured · analysis sends image to Google Gemini.':'On-device colour analysis · set GEMINI_API_KEY for full AI vision.'));
+fetch('/api/favourites').then(r=>r.json()).then(ids=>{saved=new Set(ids);render()});
+let original=[];fetch('/api/catalog').then(r=>r.json()).then(p=>original=p);
+$('searchBtn').onclick=async()=>{try{let r=await fetch('/api/search?q='+encodeURIComponent($('searchQuery').value));all=await r.json();filter='all';render()}catch(e){$('status').textContent=e.message}};
+$('clearSearch').onclick=()=>{all=original;filter='all';$('searchQuery').value='';render()};
+$('ask').onclick=async()=>{let query=$('stylistQuery').value.trim();if(!query)return;$('ask').disabled=true;$('stylistStatus').textContent='Curating…';try{let r=await fetch('/api/stylist',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({query,budget:Number($('budget').value)})});if(!r.ok)throw Error('Check your preferences');let d=await r.json();$('stylistReply').innerHTML='<h3>Your styling edit</h3><p>'+esc(d.message)+'</p>'+d.sets.map(s=>'<p>Coordinated set · '+money(s.price)+' · '+s.items.map(p=>esc(p.name)).join(', ')+'</p>').join('');$('stylistProducts').innerHTML=d.products.map(card).join('');$('stylistStatus').textContent='Ready';}catch(e){$('stylistStatus').textContent=e.message}finally{$('ask').disabled=false}};
+$('historyBtn').onclick=async()=>{let h=await fetch('/api/history').then(r=>r.json());$('history').innerHTML=h.map(x=>'<p>'+esc(x.query)+'</p>').join('')||'No history yet.'};
+fetch('/api/credits').then(r=>r.json()).then(c=>{let d=document.createElement('details');d.innerHTML='<summary>Photo credits and licences</summary>'+Object.entries(c).map(([id,x])=>'<p>'+esc(id)+' · '+esc(x.author)+' · '+esc(x.license)+' · '+esc(x.source)+' · '+esc(x.license_url)+'</p>').join('');document.querySelector('footer').append(d)});
+
+// ---------- Sri Lalitha featured store ----------
+function partnerCard(p){return `<a class="product partner" href="${esc(p.url)}" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="${esc(p.image)}" alt="${esc(p.name)}"><div class="info"><span class="eyebrow"><span class="live"></span>${esc(p.category)} · live</span><h3>${esc(p.name)}</h3><span class="price">${p.price?'₹'+Number(p.price).toLocaleString('en-IN'):'On request'}</span><span class="ext">View at Lalitha ↗</span></div></a>`}
+fetch('/api/lalitha').then(r=>r.json()).then(items=>{$('lalithaGrid').innerHTML=items.map(partnerCard).join('')||'Collection coming soon.'}).catch(()=>{$('lalithaGrid').innerHTML='Could not load the featured store.'});
+
+// ---------- circle-to-search style visual sheet ----------
+let xsState={keywords:[],active:0};
+function xsKeywordsRender(){$('xsKeywords').innerHTML=xsState.keywords.map((k,i)=>`<button data-kw="${i}" class="${i===xsState.active?'active':''}">${esc(k)}</button>`).join('')}
+function amzCard(a){return `<a class="product" href="${esc(a.url)}" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="${esc(a.image)}" alt="${esc(a.title)}"><div class="info"><span class="eyebrow">Amazon · live listing</span><h3>${esc(a.title)}</h3><span class="price">${esc(a.price||'View price')}</span><span class="ext">View on Amazon ↗</span></div></a>`}
+function renderAmazon(list){
+ const q=xsState.keywords[xsState.active]||'jewellery';
+ $('xsAmazon').innerHTML=`<article class="product"><div class="info"><h3>Find matching jewellery on Amazon</h3><p>Suggested search: ${esc(q)}</p><a class="ext" href="https://www.amazon.in/s?k=${encodeURIComponent(q)}" target="_blank" rel="noopener noreferrer">Search Amazon India ↗</a><p>Check current prices, availability and materials on Amazon. Search suggestions are based on your outfit, not verified product matches.</p><button id="checkAmazonListings" class="secondary">Try loading product listings</button></div></article>`+(list||[]).map(amzCard).join('');
+ $('checkAmazonListings').onclick=()=>loadAmazon(q);
+}
+let amazonRequest=0;
+async function loadAmazon(q){if(!q)return;const request=++amazonRequest;$('xsAmazonNote').textContent='Checking Amazon… You can also open the search link now.';try{const r=await fetch('/api/amazon?q='+encodeURIComponent(q)+'&limit=8&style='+encodeURIComponent($('style').value));if(!r.ok)throw Error('Unavailable');const list=await r.json();if(request!==amazonRequest)return;renderAmazon(list);$('xsAmazonNote').textContent=list.length?'Retrieved listings; verify price and availability on Amazon.':'Amazon did not return listings. Use the suggested search link above.'}catch(e){if(request===amazonRequest)$('xsAmazonNote').textContent='Amazon is unavailable. Use the suggested search link above.'}}
+$('xsKeywords').onclick=e=>{const b=e.target.closest('[data-kw]');if(!b)return;xsState.active=+b.dataset.kw;xsKeywordsRender();amazonRequest++;renderAmazon([]);$('xsQuery').textContent='“'+xsState.keywords[xsState.active]+'”';$('xsAmazonNote').textContent='Open Amazon to browse this suggestion.'};
+function openSheet(){const el=$('xsheet');if(!el.dataset.ready)return;el.hidden=false;requestAnimationFrame(()=>el.classList.add('open'));$('xsOpen').hidden=true}
+function closeSheet(){const el=$('xsheet');el.classList.remove('open');setTimeout(()=>{el.hidden=true},420);$('xsOpen').hidden=false}
+$('xsClose').onclick=closeSheet;$('xsScrim').onclick=closeSheet;$('xsOpen').onclick=openSheet;
+$('xsAllLocal').onclick=closeSheet;$('xsAllLalitha').onclick=closeSheet;
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('xsheet').hidden)closeSheet()});
+function showVisual(d){
+  amazonRequest++;
+  xsState={keywords:(d.keywords||[]).slice(),active:0};
+  if(!xsState.keywords.length)return;
+  xsKeywordsRender();
+  $('xsTitle').textContent='Chains & earrings for '+((d.profile&&d.profile.outfit_type)||'your photo').toLowerCase();
+  $('xsExplain').textContent=d.advice||d.explain||'';
+  const row=list=>(list||[]).map(p=>`<article class="product"><img loading="lazy" src="${esc(p.image)}" alt="${esc(p.name)}"><div class="info"><span class="eyebrow">${esc(p.category)}</span><h3>${esc(p.name)}</h3><span class="price">${money(p.price)}</span>${p.score!=null?`<p class="match">${p.score}/100 match</p>`:''}</div></article>`).join('');
+  $('xsChains').innerHTML=row(d.picks&&d.picks.chains)||'No chains within this budget.';
+  $('xsEarrings').innerHTML=row(d.picks&&d.picks.earrings)||'No earrings within this budget.';
+  const lp=(d.lalitha_picks&&d.lalitha_picks.chains||[]).concat(d.lalitha_picks&&d.lalitha_picks.earrings||[]);
+  $('xsLalitha').innerHTML=lp.map(partnerCard).join('')||'No live chain or earring listings matched.';
+  renderAmazon(d.amazon||[]);
+  $('xsQuery').textContent='“'+(xsState.keywords[0]||'jewellery')+'”';
+  $('xsAmazonNote').textContent=(d.amazon&&d.amazon.length)?'Live Amazon.in results matched to your outfit — tap a card to open the listing.':'';
+  $('xsheet').dataset.ready='1';
+  $('xsheet').hidden=true;$('xsheet').classList.remove('open');$('xsOpen').hidden=true;
+}
+
+// ---------- reveal on scroll ----------
+if('IntersectionObserver' in window){
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.1,rootMargin:'0px 0px -30px 0px'});
+  document.querySelectorAll('.section .sec-head, .section .panel, #catalog, #lalithaGrid, .section .look, footer').forEach(el=>{el.classList.add('reveal');io.observe(el)});
+}
+
+</script>
+</body>
+</html>

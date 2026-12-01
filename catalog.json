@@ -1,0 +1,2760 @@
+[
+  {
+    "id": "J001",
+    "name": "Temple necklace",
+    "category": "necklace",
+    "metal": "gold",
+    "style": "traditional",
+    "price": 2499,
+    "occasions": [
+      "wedding",
+      "festive"
+    ],
+    "necklines": [
+      "round",
+      "square"
+    ],
+    "design": "plain",
+    "weight": "heavy",
+    "image": "/static/products/J001.jpg"
+  },
+  {
+    "id": "J002",
+    "name": "Pearl pendant",
+    "category": "necklace",
+    "metal": "gold",
+    "style": "minimal",
+    "price": 899,
+    "occasions": [
+      "casual",
+      "office",
+      "party"
+    ],
+    "necklines": [
+      "v_neck",
+      "round",
+      "square"
+    ],
+    "design": "pearl",
+    "weight": "light",
+    "image": "/static/products/J002.jpg"
+  },
+  {
+    "id": "J003",
+    "name": "Silver long chain",
+    "category": "necklace",
+    "metal": "silver",
+    "style": "modern",
+    "price": 1199,
+    "occasions": [
+      "party",
+      "casual"
+    ],
+    "necklines": [
+      "high",
+      "v_neck"
+    ],
+    "design": "plain",
+    "weight": "medium",
+    "image": "/static/products/J003.jpg"
+  },
+  {
+    "id": "J004",
+    "name": "Kundan choker",
+    "category": "necklace",
+    "metal": "gold",
+    "style": "traditional",
+    "price": 1999,
+    "occasions": [
+      "wedding",
+      "festive"
+    ],
+    "necklines": [
+      "round",
+      "square"
+    ],
+    "design": "plain",
+    "weight": "heavy",
+    "image": "/static/products/J004.jpg"
+  },
+  {
+    "id": "J005",
+    "name": "Gold jhumka",
+    "category": "earrings",
+    "metal": "gold",
+    "style": "traditional",
+    "price": 799,
+    "occasions": [
+      "wedding",
+      "festive"
+    ],
+    "necklines": [],
+    "design": "plain",
+    "weight": "heavy",
+    "image": "/static/products/J005.jpg"
+  },
+  {
+    "id": "J006",
+    "name": "Pearl studs",
+    "category": "earrings",
+    "metal": "gold",
+    "style": "minimal",
+    "price": 499,
+    "occasions": [
+      "office",
+      "casual",
+      "party"
+    ],
+    "necklines": [],
+    "design": "pearl",
+    "weight": "light",
+    "image": "/static/products/J006.jpg"
+  },
+  {
+    "id": "J007",
+    "name": "Silver hoops",
+    "category": "earrings",
+    "metal": "silver",
+    "style": "modern",
+    "price": 699,
+    "occasions": [
+      "party",
+      "casual"
+    ],
+    "necklines": [],
+    "design": "plain",
+    "weight": "medium",
+    "image": "/static/products/J007.jpg"
+  },
+  {
+    "id": "J008",
+    "name": "Antique bangles",
+    "category": "bracelet",
+    "metal": "gold",
+    "style": "traditional",
+    "price": 1299,
+    "occasions": [
+      "wedding",
+      "festive"
+    ],
+    "necklines": [],
+    "design": "plain",
+    "weight": "heavy",
+    "image": "/static/products/J008.jpg"
+  },
+  {
+    "id": "J009",
+    "name": "Fine chain bracelet",
+    "category": "bracelet",
+    "metal": "silver",
+    "style": "minimal",
+    "price": 599,
+    "occasions": [
+      "office",
+      "casual"
+    ],
+    "necklines": [],
+    "design": "plain",
+    "weight": "light",
+    "image": "/static/products/J009.jpg"
+  },
+  {
+    "id": "J010",
+    "name": "Rose gold ring",
+    "category": "ring",
+    "metal": "rose_gold",
+    "style": "modern",
+    "price": 899,
+    "occasions": [
+      "party",
+      "casual"
+    ],
+    "necklines": [],
+    "design": "plain",
+    "weight": "medium",
+    "image": "/static/products/J010.jpg"
+  },
+  {
+    "id": "J011",
+    "name": "Gold floral ring",
+    "category": "ring",
+    "metal": "gold",
+    "style": "traditional",
+    "price": 699,
+    "occasions": [
+      "festive",
+      "wedding"
+    ],
+    "necklines": [],
+    "design": "plain",
+    "weight": "heavy",
+    "image": "/static/products/J011.jpg"
+  },
+  {
+    "id": "J012",
+    "name": "Silver studs",
+    "category": "earrings",
+    "metal": "silver",
+    "style": "minimal",
+    "price": 399,
+    "occasions": [
+      "office",
+      "casual"
+    ],
+    "necklines": [],
+    "design": "plain",
+    "weight": "light",
+    "image": "/static/products/J012.jpg"
+  },
+  {
+    "id": "J013",
+    "name": "Ruby heritage collar",
+    "category": "necklace",
+    "metal": "gold",
+    "style": "traditional",
+    "price": 2799,
+    "design": "ruby",
+    "occasions": [
+      "wedding",
+      "festive"
+    ],
+    "necklines": [
+      "round",
+      "square",
+      "v_neck"
+    ],
+    "weight": "heavy",
+    "image": "/static/products/J013.jpg"
+  },
+  {
+    "id": "J014",
+    "name": "Emerald pendant",
+    "category": "necklace",
+    "metal": "gold",
+    "style": "modern",
+    "price": 1499,
+    "design": "emerald",
+    "occasions": [
+      "party",
+      "casual",
+      "office"
+    ],
+    "necklines": [
+      "round",
+      "square",
+      "v_neck"
+    ],
+    "weight": "medium",
+    "image": "/static/products/J014.jpg"
+  },
+  {
+    "id": "J015",
+    "name": "Pearl strand",
+    "category": "necklace",
+    "metal": "gold",
+    "style": "minimal",
+    "price": 1599,
+    "design": "pearl",
+    "occasions": [
+      "party",
+      "casual",
+      "office"
+    ],
+    "necklines": [
+      "round",
+      "square",
+      "v_neck"
+    ],
+    "weight": "light",
+    "image": "/static/products/J015.jpg"
+  },
+  {
+    "id": "J016",
+    "name": "Ruby drops",
+    "category": "earrings",
+    "metal": "gold",
+    "style": "traditional",
+    "price": 1199,
+    "design": "ruby",
+    "occasions": [
+      "wedding",
+      "festive"
+    ],
+    "necklines": [],
+    "weight": "heavy",
+    "image": "/static/products/J016.jpg"
+  },
+  {
+    "id": "J017",
+    "name": "Emerald studs",
+    "category": "earrings",
+    "metal": "gold",
+    "style": "modern",
+    "price": 999,
+    "design": "emerald",
+    "occasions": [
+      "party",
+      "casual",
+      "office"
+    ],
+    "necklines": [],
+    "weight": "medium",
+    "image": "/static/products/J017.jpg"
+  },
+  {
+    "id": "J018",
+    "name": "Pearl hoops",
+    "category": "earrings",
+    "metal": "gold",
+    "style": "modern",
+    "price": 899,
+    "design": "pearl",
+    "occasions": [
+      "party",
+      "casual",
+      "office"
+    ],
+    "necklines": [],
+    "weight": "medium",
+    "image": "/static/products/J018.jpg"
+  },
+  {
+    "id": "J019",
+    "name": "Rose cuff",
+    "category": "bracelet",
+    "metal": "rose_gold",
+    "style": "modern",
+    "price": 1299,
+    "design": "plain",
+    "occasions": [
+      "party",
+      "casual",
+      "office"
+    ],
+    "necklines": [],
+    "weight": "medium",
+    "image": "/static/products/J019.jpg"
+  },
+  {
+    "id": "J020",
+    "name": "Pearl bracelet",
+    "category": "bracelet",
+    "metal": "gold",
+    "style": "minimal",
+    "price": 799,
+    "design": "pearl",
+    "occasions": [
+      "party",
+      "casual",
+      "office"
+    ],
+    "necklines": [],
+    "weight": "light",
+    "image": "/static/products/J020.jpg"
+  },
+  {
+    "id": "J021",
+    "name": "Emerald cocktail ring",
+    "category": "ring",
+    "metal": "gold",
+    "style": "modern",
+    "price": 1399,
+    "design": "emerald",
+    "occasions": [
+      "party",
+      "casual",
+      "office"
+    ],
+    "necklines": [],
+    "weight": "medium",
+    "image": "/static/products/J021.jpg"
+  },
+  {
+    "id": "J022",
+    "name": "Ruby floral ring",
+    "category": "ring",
+    "metal": "gold",
+    "style": "traditional",
+    "price": 1099,
+    "design": "ruby",
+    "occasions": [
+      "wedding",
+      "festive"
+    ],
+    "necklines": [],
+    "weight": "heavy",
+    "image": "/static/products/J022.jpg"
+  },
+  {
+    "id": "J023",
+    "name": "Silver pendant",
+    "category": "necklace",
+    "metal": "silver",
+    "style": "minimal",
+    "price": 999,
+    "design": "plain",
+    "occasions": [
+      "party",
+      "casual",
+      "office"
+    ],
+    "necklines": [
+      "round",
+      "square",
+      "v_neck"
+    ],
+    "weight": "light",
+    "image": "/static/products/J023.jpg"
+  },
+  {
+    "id": "J024",
+    "name": "Silver cuff",
+    "category": "bracelet",
+    "metal": "silver",
+    "style": "modern",
+    "price": 1099,
+    "design": "plain",
+    "occasions": [
+      "party",
+      "casual",
+      "office"
+    ],
+    "necklines": [],
+    "weight": "medium",
+    "image": "/static/products/J024.jpg"
+  },
+  {
+    "id": "SD623952925108",
+    "name": "Sukkhi Gold Alloy Necklace Set ( Pack of 1 )",
+    "category": "necklace",
+    "metal": "gold",
+    "style": "modern",
+    "price": 236,
+    "occasions": [
+      "festive",
+      "party"
+    ],
+    "necklines": [
+      "round",
+      "square",
+      "v_neck"
+    ],
+    "weight": "heavy",
+    "design": "plain",
+    "image": "/static/products/SD623952925108.jpg"
+  },
+  {
+    "id": "SD679968492908",
+    "name": "RIENTA JWL Golden Alloy Necklace ( Pack of 1 )",
+    "category": "necklace",
+    "metal": "gold",
+    "style": "modern",
+    "price": 338,
+    "occasions": [
+      "festive",
+      "party"
+    ],
+    "necklines": [
+      "round",
+      "square",
+      "v_neck"
+    ],
+    "weight": "medium",
+    "design": "plain",
+    "image": "/static/products/SD679968492908.jpg"
+  },
+  {
+    "id": "SD656576836595",
+    "name": "Rhosyn Multicolor Brass Necklace Set ( Pack of 1 )",
+    "category": "necklace",
+    "metal": "gold",
+    "style": "modern",
+    "price": 374,
+    "occasions": [
+      "festive",
+      "party"
+    ],
+    "necklines": [
+      "round",
+      "square",
+      "v_neck"
+    ],
+    "weight": "heavy",
+    "design": "plain",
+    "image": "/static/products/SD656576836595.jpg"
+  },
+  {
+    "id": "SD664576854294",
+    "name": "RIENTA JWL Golden Alloy Necklace Set ( Pack of 1 )",
+    "category": "necklace",
+    "metal": "gold",
+    "style": "modern",
+    "price": 305,
+    "occasions": [
+      "festive",
+      "party"
+    ],
+    "necklines": [
+      "round",
+      "square",
+      "v_neck"
+    ],
+    "weight": "heavy",
+    "design": "plain",
+    "image": "/static/products/SD664576854294.jpg"
+  },
+  {
+    "id": "SD634976952208",
+    "name": "Sukkhi Gold Alloy Necklace Set ( Pack of 1 )",
+    "category": "necklace",
+    "metal": "gold",
+    "style": "modern",
+    "price": 230,
+    "occasions": [
+      "festive",
+      "party"
+    ],
+    "necklines": [
+      "round",
+      "square",
+      "v_neck"
+    ],
+    "weight": "heavy",
+    "design": "plain",
+    "image": "/static/products/SD634976952208.jpg"
+  },
+  {
+    "id": "SD632909999076",
+    "name": "Samridhi DC Stylish Mirror Work Jhumka Earrings, Silver Oxidised Jhumka Earrings For Women",
+    "category": "earrings",
+    "metal": "silver",
+    "style": "modern",
+    "price": 169,
+    "occasions": [
+      "festive",
+      "party"
+    ],
+    "necklines": [],
+    "weight": "medium",
+    "design": "plain",
+    "image": "/static/products/SD632909999076.jpg"
+  },
+  {
+    "id": "SD678453264570",
+    "name": "Thrillz Gold Rings ( Pack of 8 )",
+    "category": "ring",
+    "metal": "gold",
+    "style": "modern",
+    "price": 202,
+    "occasions": [
+      "festive",
+      "party"
+    ],
+    "necklines": [],
+    "weight": "medium",
+    "design": "plain",
+    "image": "/static/products/SD678453264570.jpg"
+  },
+  {
+    "id": "SD667608732947",
+    "name": "Vani Enterprise Gold Brass Necklace Set ( Pack of 1 )",
+    "category": "necklace",
+    "metal": "gold",
+    "style": "modern",
+    "price": 276,
+    "occasions": [
+      "festive",
+      "party"
+    ],
+    "necklines": [
+      "round",
+      "square",
+      "v_neck"
+    ],
+    "weight": "heavy",
+    "design": "plain",
+    "image": "/static/products/SD667608732947.jpg"
+  },
+  {
+    "id": "SD627257781284",
+    "name": "YASH SALES Gold Brass Necklace Set ( Pack of 1 )",
+    "category": "necklace",
+    "metal": "gold",
+    "style": "modern",
+    "price": 276,
+    "occasions": [
+      "festive",
+      "party"
+    ],
+    "necklines": [
+      "round",
+      "square",
+      "v_neck"
+    ],
+    "weight": "heavy",
+    "design": "plain",
+    "image": "/static/products/SD627257781284.jpg"
+  },
+  {
+    "id": "SD655884318121",
+    "name": "BS JEWEL Gold Brass Necklace Set ( Pack of 1 )",
+    "category": "necklace",
+    "metal": "gold",
+    "style": "modern",
+    "price": 374,
+    "occasions": [
+      "festive",
+      "party"
+    ],
+    "necklines": [
+      "round",
+      "square",
+      "v_neck"
+    ],
+    "weight": "heavy",
+    "design": "plain",
+    "image": "/static/products/SD655884318121.jpg"
+  },
+  {
+    "id": "SD674190795431",
+    "name": "zestylo White Pearls Necklace Set ( Pack of 5 )",
+    "category": "necklace",
+    "metal": "gold",
+    "style": "modern",
+    "price": 228,
+    "occasions": [
+      "festive",
+      "party"
+    ],
+    "necklines": [
+      "round",
+      "square",
+      "v_neck"
+    ],
+    "weight": "heavy",
+    "design": "gemstone",
+    "image": "/static/products/SD674190795431.jpg",
+    "gem": "pearl"
+  },
+  {
+    "id": "SD657251425947",
+    "name": "Shivay Fashion Gold Alloy Necklace ( Pack of 9 )",
+    "category": "necklace",
+    "metal": "gold",
+    "style": "modern",
+    "price": 393,
+    "occasions": [
+      "festive",
+      "party"
+    ],
+    "necklines": [
+      "round",
+      "square",
+      "v_neck"
+    ],
+    "weight": "medium",
+    "design": "plain",
+    "image": "/static/products/SD657251425947.jpg"
+  },
+  {
+    "id": "SD652486808830",
+    "name": "KEYMAX Golden Alloy Necklace ( Pack of 1 )",
+    "category": "necklace",
+    "metal": "gold",
+    "style": "modern",
+    "price": 393,
+    "occasions": [
+      "festive",
+      "party"
+    ],
+    "necklines": [
+      "round",
+      "square",
+      "v_neck"
+    ],
+    "weight": "medium",
+    "design": "plain",
+    "image": "/static/products/SD652486808830.jpg"
+  },
+  {
+    "id": "SD634906551443",
+    "name": "Djewels. Golden Alloy Necklace ( Pack of 1 )",
+    "category": "necklace",
+    "metal": "gold",
+    "style": "modern",
+    "price": 227,
+    "occasions": [
+      "festive",
+      "party"
+    ],
+    "necklines": [
+      "round",
+      "square",
+      "v_neck"
+    ],
+    "weight": "medium",
+    "design": "plain",
+    "image": "/static/products/SD634906551443.jpg"
+  },
+  {
+    "id": "SD658702543648",
+    "name": "JOKERWAL BROTHERS Multi Color Alloy Necklace Set ( Pack of 1 )",
+    "category": "necklace",
+    "metal": "gold",
+    "style": "modern",
+    "price": 227,
+    "occasions": [
+      "festive",
+      "party"
+    ],
+    "necklines": [
+      "round",
+      "square",
+      "v_neck"
+    ],
+    "weight": "heavy",
+    "design": "plain",
+    "image": "/static/products/SD658702543648.jpg"
+  },
+  {
+    "id": "SD645366526297",
+    "name": "zestylo Green Alloy Necklace Set ( Pack of 4 )",
+    "category": "necklace",
+    "metal": "gold",
+    "style": "modern",
+    "price": 247,
+    "occasions": [
+      "festive",
+      "party"
+    ],
+    "necklines": [
+      "round",
+      "square",
+      "v_neck"
+    ],
+    "weight": "heavy",
+    "design": "plain",
+    "image": "/static/products/SD645366526297.jpg"
+  },
+  {
+    "id": "SD680520659455",
+    "name": "Jay Multicolor Alloy Necklace ( Pack of 1 )",
+    "category": "necklace",
+    "metal": "gold",
+    "style": "modern",
+    "price": 276,
+    "occasions": [
+      "festive",
+      "party"
+    ],
+    "necklines": [
+      "round",
+      "square",
+      "v_neck"
+    ],
+    "weight": "medium",
+    "design": "plain",
+    "image": "/static/products/SD680520659455.jpg"
+  },
+  {
+    "id": "SD662043720644",
+    "name": "PUJVI Gold Alloy Necklace Set ( Pack of 1 )",
+    "category": "necklace",
+    "metal": "gold",
+    "style": "modern",
+    "price": 307,
+    "occasions": [
+      "festive",
+      "party"
+    ],
+    "necklines": [
+      "round",
+      "square",
+      "v_neck"
+    ],
+    "weight": "heavy",
+    "design": "plain",
+    "image": "/static/products/SD662043720644.jpg"
+  },
+  {
+    "id": "SD681139070236",
+    "name": "JOKERWAL BROTHERS Red Alloy Necklace Set ( Pack of 1 )",
+    "category": "necklace",
+    "metal": "gold",
+    "style": "modern",
+    "price": 252,
+    "occasions": [
+      "festive",
+      "party"
+    ],
+    "necklines": [
+      "round",
+      "square",
+      "v_neck"
+    ],
+    "weight": "heavy",
+    "design": "plain",
+    "image": "/static/products/SD681139070236.jpg"
+  },
+  {
+    "id": "SD657756873441",
+    "name": "LAFORWORD Golden Alloy Necklace ( Pack of 1 )",
+    "category": "necklace",
+    "metal": "gold",
+    "style": "modern",
+    "price": 277,
+    "occasions": [
+      "festive",
+      "party"
+    ],
+    "necklines": [
+      "round",
+      "square",
+      "v_neck"
+    ],
+    "weight": "medium",
+    "design": "plain",
+    "image": "/static/products/SD657756873441.jpg"
+  },
+  {
+    "id": "SD662971317690",
+    "name": "SR Creation Multicolor Alloy Necklace ( Pack of 2 )",
+    "category": "necklace",
+    "metal": "gold",
+    "style": "modern",
+    "price": 177,
+    "occasions": [
+      "festive",
+      "party"
+    ],
+    "necklines": [
+      "round",
+      "square",
+      "v_neck"
+    ],
+    "weight": "medium",
+    "design": "plain",
+    "image": "/static/products/SD662971317690.jpg"
+  },
+  {
+    "id": "SD623952925108",
+    "name": "Sukkhi Gold Alloy Necklace Set ( Pack of 1 )",
+    "category": "necklace",
+    "metal": "gold",
+    "style": "modern",
+    "price": 236,
+    "occasions": [
+      "festive",
+      "party"
+    ],
+    "necklines": [
+      "round",
+      "square",
+      "v_neck"
+    ],
+    "weight": "heavy",
+    "design": "plain",
+    "image": "/static/products/SD623952925108.jpg"
+  },
+  {
+    "id": "SD660751100842",
+    "name": "SR Creation Golden Alloy Necklace ( Pack of 1 )",
+    "category": "necklace",
+    "metal": "gold",
+    "style": "modern",
+    "price": 158,
+    "occasions": [
+      "festive",
+      "party"
+    ],
+    "necklines": [
+      "round",
+      "square",
+      "v_neck"
+    ],
+    "weight": "medium",
+    "design": "plain",
+    "image": "/static/products/SD660751100842.jpg"
+  },
+  {
+    "id": "SD668843566193",
+    "name": "JOKERWAL BROTHERS Multi Color Alloy Necklace Set ( Pack of 1 )",
+    "category": "necklace",
+    "metal": "gold",
+    "style": "modern",
+    "price": 227,
+    "occasions": [
+      "festive",
+      "party"
+    ],
+    "necklines": [
+      "round",
+      "square",
+      "v_neck"
+    ],
+    "weight": "heavy",
+    "design": "plain",
+    "image": "/static/products/SD668843566193.jpg"
+  },
+  {
+    "id": "SD672309563600",
+    "name": "zestylo Green Pearls Necklace Set ( Pack of 1 )",
+    "category": "necklace",
+    "metal": "gold",
+    "style": "modern",
+    "price": 228,
+    "occasions": [
+      "festive",
+      "party"
+    ],
+    "necklines": [
+      "round",
+      "square",
+      "v_neck"
+    ],
+    "weight": "heavy",
+    "design": "gemstone",
+    "image": "/static/products/SD672309563600.jpg",
+    "gem": "pearl"
+  },
+  {
+    "id": "SD674852271718",
+    "name": "Jay Multicolor Alloy Necklace ( Pack of 1 )",
+    "category": "necklace",
+    "metal": "gold",
+    "style": "modern",
+    "price": 276,
+    "occasions": [
+      "festive",
+      "party"
+    ],
+    "necklines": [
+      "round",
+      "square",
+      "v_neck"
+    ],
+    "weight": "medium",
+    "design": "plain",
+    "image": "/static/products/SD674852271718.jpg"
+  },
+  {
+    "id": "SD667623842847",
+    "name": "MAHIMA ART JEWELLERY Golden Brass Necklace ( Pack of 1 )",
+    "category": "necklace",
+    "metal": "gold",
+    "style": "modern",
+    "price": 295,
+    "occasions": [
+      "festive",
+      "party"
+    ],
+    "necklines": [
+      "round",
+      "square",
+      "v_neck"
+    ],
+    "weight": "medium",
+    "design": "plain",
+    "image": "/static/products/SD667623842847.jpg"
+  },
+  {
+    "id": "SD6917529683966223834",
+    "name": "Jewar Mandi Brass Yellow Collar Designer Gold Plated Necklace",
+    "category": "necklace",
+    "metal": "gold",
+    "style": "modern",
+    "price": 269,
+    "occasions": [
+      "festive",
+      "party"
+    ],
+    "necklines": [
+      "high",
+      "round"
+    ],
+    "weight": "medium",
+    "design": "plain",
+    "image": "/static/products/SD6917529683966223834.jpg"
+  },
+  {
+    "id": "SD659729998763",
+    "name": "RIENTA JWL Golden Alloy Necklace Set ( Pack of 1 )",
+    "category": "necklace",
+    "metal": "gold",
+    "style": "modern",
+    "price": 256,
+    "occasions": [
+      "festive",
+      "party"
+    ],
+    "necklines": [
+      "round",
+      "square",
+      "v_neck"
+    ],
+    "weight": "heavy",
+    "design": "plain",
+    "image": "/static/products/SD659729998763.jpg"
+  },
+  {
+    "id": "SD637068647983",
+    "name": "SHREE MAULI CREATION Sea Green Alloy Necklace ( Pack of 1 )",
+    "category": "necklace",
+    "metal": "gold",
+    "style": "modern",
+    "price": 177,
+    "occasions": [
+      "festive",
+      "party"
+    ],
+    "necklines": [
+      "round",
+      "square",
+      "v_neck"
+    ],
+    "weight": "medium",
+    "design": "plain",
+    "image": "/static/products/SD637068647983.jpg"
+  },
+  {
+    "id": "SD648701416980",
+    "name": "Lily Gold Brass Necklace Set ( Pack of 1 )",
+    "category": "necklace",
+    "metal": "gold",
+    "style": "modern",
+    "price": 276,
+    "occasions": [
+      "festive",
+      "party"
+    ],
+    "necklines": [
+      "round",
+      "square",
+      "v_neck"
+    ],
+    "weight": "heavy",
+    "design": "plain",
+    "image": "/static/products/SD648701416980.jpg"
+  },
+  {
+    "id": "SD668474000277",
+    "name": "JOKERWAL BROTHERS Multi Color Alloy Necklace ( Pack of 1 )",
+    "category": "necklace",
+    "metal": "gold",
+    "style": "modern",
+    "price": 349,
+    "occasions": [
+      "festive",
+      "party"
+    ],
+    "necklines": [
+      "round",
+      "square",
+      "v_neck"
+    ],
+    "weight": "medium",
+    "design": "plain",
+    "image": "/static/products/SD668474000277.jpg"
+  },
+  {
+    "id": "SD629046120566",
+    "name": "raajis Multi Color Alloy Necklace Set ( Pack of 1 )",
+    "category": "necklace",
+    "metal": "gold",
+    "style": "modern",
+    "price": 281,
+    "occasions": [
+      "festive",
+      "party"
+    ],
+    "necklines": [
+      "round",
+      "square",
+      "v_neck"
+    ],
+    "weight": "heavy",
+    "design": "plain",
+    "image": "/static/products/SD629046120566.jpg"
+  },
+  {
+    "id": "SD678814564510",
+    "name": "JOKERWAL BROTHERS Green Alloy Necklace ( Pack of 1 )",
+    "category": "necklace",
+    "metal": "gold",
+    "style": "modern",
+    "price": 349,
+    "occasions": [
+      "festive",
+      "party"
+    ],
+    "necklines": [
+      "round",
+      "square",
+      "v_neck"
+    ],
+    "weight": "medium",
+    "design": "plain",
+    "image": "/static/products/SD678814564510.jpg"
+  },
+  {
+    "id": "SD632760985195",
+    "name": "Sukkhi Alloy Golden Choker Traditional 18kt Gold Plated Necklace set Combo",
+    "category": "necklace",
+    "metal": "gold",
+    "style": "traditional",
+    "price": 263,
+    "occasions": [
+      "festive",
+      "wedding"
+    ],
+    "necklines": [
+      "high",
+      "round"
+    ],
+    "weight": "heavy",
+    "design": "plain",
+    "image": "/static/products/SD632760985195.jpg"
+  },
+  {
+    "id": "SD670238348826",
+    "name": "OCHORI Golden Brass Necklace Set ( Pack of 1 )",
+    "category": "necklace",
+    "metal": "gold",
+    "style": "modern",
+    "price": 238,
+    "occasions": [
+      "festive",
+      "party"
+    ],
+    "necklines": [
+      "round",
+      "square",
+      "v_neck"
+    ],
+    "weight": "heavy",
+    "design": "plain",
+    "image": "/static/products/SD670238348826.jpg"
+  },
+  {
+    "id": "SD651752738080",
+    "name": "SR Creation Golden Alloy Necklace ( Pack of 1 )",
+    "category": "necklace",
+    "metal": "gold",
+    "style": "modern",
+    "price": 158,
+    "occasions": [
+      "festive",
+      "party"
+    ],
+    "necklines": [
+      "round",
+      "square",
+      "v_neck"
+    ],
+    "weight": "medium",
+    "design": "plain",
+    "image": "/static/products/SD651752738080.jpg"
+  },
+  {
+    "id": "SD637262446224",
+    "name": "JAY BHOLENATH ORNAMENTS Traditional Jhumka Earrings ( Set of 4 )",
+    "category": "earrings",
+    "metal": "gold",
+    "style": "traditional",
+    "price": 159,
+    "occasions": [
+      "festive",
+      "wedding"
+    ],
+    "necklines": [],
+    "weight": "medium",
+    "design": "plain",
+    "image": "/static/products/SD637262446224.jpg"
+  },
+  {
+    "id": "SD642697195991",
+    "name": "KAYAANSH Traditional Jhumka Earrings ( Set of 1 )",
+    "category": "earrings",
+    "metal": "gold",
+    "style": "traditional",
+    "price": 207,
+    "occasions": [
+      "festive",
+      "wedding"
+    ],
+    "necklines": [],
+    "weight": "medium",
+    "design": "plain",
+    "image": "/static/products/SD642697195991.jpg"
+  },
+  {
+    "id": "SD633349544748",
+    "name": "Tulsi Imitation Jewellery Traditional Jhumka Earrings ( Set of 6 )",
+    "category": "earrings",
+    "metal": "gold",
+    "style": "traditional",
+    "price": 197,
+    "occasions": [
+      "festive",
+      "wedding"
+    ],
+    "necklines": [],
+    "weight": "medium",
+    "design": "plain",
+    "image": "/static/products/SD633349544748.jpg"
+  },
+  {
+    "id": "SD622130978292",
+    "name": "rr design Traditional Jhumka Earrings ( Set of 2 )",
+    "category": "earrings",
+    "metal": "gold",
+    "style": "traditional",
+    "price": 374,
+    "occasions": [
+      "festive",
+      "wedding"
+    ],
+    "necklines": [],
+    "weight": "medium",
+    "design": "plain",
+    "image": "/static/products/SD622130978292.jpg"
+  },
+  {
+    "id": "SD639129149201",
+    "name": "KAYAANSH Traditional Jhumka Earrings ( Set of 4 )",
+    "category": "earrings",
+    "metal": "gold",
+    "style": "traditional",
+    "price": 197,
+    "occasions": [
+      "festive",
+      "wedding"
+    ],
+    "necklines": [],
+    "weight": "medium",
+    "design": "plain",
+    "image": "/static/products/SD639129149201.jpg"
+  },
+  {
+    "id": "SD632909999076",
+    "name": "Samridhi DC Stylish Mirror Work Jhumka Earrings, Silver Oxidised Jhumka Earrings For Women",
+    "category": "earrings",
+    "metal": "silver",
+    "style": "modern",
+    "price": 169,
+    "occasions": [
+      "festive",
+      "party"
+    ],
+    "necklines": [],
+    "weight": "medium",
+    "design": "plain",
+    "image": "/static/products/SD632909999076.jpg"
+  },
+  {
+    "id": "SD642359434741",
+    "name": "Tulsi Imitation Jewellery Traditional Jhumka Earrings ( Set of 6 )",
+    "category": "earrings",
+    "metal": "gold",
+    "style": "traditional",
+    "price": 177,
+    "occasions": [
+      "festive",
+      "wedding"
+    ],
+    "necklines": [],
+    "weight": "medium",
+    "design": "plain",
+    "image": "/static/products/SD642359434741.jpg"
+  },
+  {
+    "id": "SD653856481488",
+    "name": "KAYAANSH Traditional Jhumka Earrings ( Set of 1 )",
+    "category": "earrings",
+    "metal": "gold",
+    "style": "traditional",
+    "price": 204,
+    "occasions": [
+      "festive",
+      "wedding"
+    ],
+    "necklines": [],
+    "weight": "medium",
+    "design": "plain",
+    "image": "/static/products/SD653856481488.jpg"
+  },
+  {
+    "id": "SD656988125340",
+    "name": "DDDR Traditional Jhumka Earrings ( Set of 1 )",
+    "category": "earrings",
+    "metal": "gold",
+    "style": "traditional",
+    "price": 208,
+    "occasions": [
+      "festive",
+      "wedding"
+    ],
+    "necklines": [],
+    "weight": "medium",
+    "design": "plain",
+    "image": "/static/products/SD656988125340.jpg"
+  },
+  {
+    "id": "SD631808770885",
+    "name": "KAYAANSH Kashmiri Jhumka Earrings ( Set of 1 )",
+    "category": "earrings",
+    "metal": "gold",
+    "style": "modern",
+    "price": 204,
+    "occasions": [
+      "festive",
+      "party"
+    ],
+    "necklines": [],
+    "weight": "medium",
+    "design": "plain",
+    "image": "/static/products/SD631808770885.jpg"
+  },
+  {
+    "id": "SD658175228302",
+    "name": "JOKERWAL BROTHERS Temple Jhumka Earrings ( Set of 1 )",
+    "category": "earrings",
+    "metal": "gold",
+    "style": "traditional",
+    "price": 299,
+    "occasions": [
+      "festive",
+      "wedding"
+    ],
+    "necklines": [],
+    "weight": "medium",
+    "design": "plain",
+    "image": "/static/products/SD658175228302.jpg"
+  },
+  {
+    "id": "SD673626960727",
+    "name": "Oriyoway Korean Jhumka Earrings ( Set of 1 )",
+    "category": "earrings",
+    "metal": "gold",
+    "style": "modern",
+    "price": 243,
+    "occasions": [
+      "festive",
+      "party"
+    ],
+    "necklines": [],
+    "weight": "medium",
+    "design": "plain",
+    "image": "/static/products/SD673626960727.jpg"
+  },
+  {
+    "id": "SD656599137571",
+    "name": "KAYAANSH Traditional Jhumka Earrings ( Set of 1 )",
+    "category": "earrings",
+    "metal": "gold",
+    "style": "traditional",
+    "price": 204,
+    "occasions": [
+      "festive",
+      "wedding"
+    ],
+    "necklines": [],
+    "weight": "medium",
+    "design": "plain",
+    "image": "/static/products/SD656599137571.jpg"
+  },
+  {
+    "id": "SD649930546877",
+    "name": "VIVASTRI Traditional Jhumka Earrings ( , Set of 1 )",
+    "category": "earrings",
+    "metal": "gold",
+    "style": "traditional",
+    "price": 179,
+    "occasions": [
+      "festive",
+      "wedding"
+    ],
+    "necklines": [],
+    "weight": "medium",
+    "design": "plain",
+    "image": "/static/products/SD649930546877.jpg"
+  },
+  {
+    "id": "SD677177267741",
+    "name": "UTSHAM TRADERS Traditional Jhumka Earrings ( Set of 1 )",
+    "category": "earrings",
+    "metal": "gold",
+    "style": "traditional",
+    "price": 139,
+    "occasions": [
+      "festive",
+      "wedding"
+    ],
+    "necklines": [],
+    "weight": "medium",
+    "design": "plain",
+    "image": "/static/products/SD677177267741.jpg"
+  },
+  {
+    "id": "SD635506294191",
+    "name": "KAYAANSH Traditional Jhumka Earrings ( Set of 1 )",
+    "category": "earrings",
+    "metal": "gold",
+    "style": "traditional",
+    "price": 204,
+    "occasions": [
+      "festive",
+      "wedding"
+    ],
+    "necklines": [],
+    "weight": "medium",
+    "design": "plain",
+    "image": "/static/products/SD635506294191.jpg"
+  },
+  {
+    "id": "SD651081498311",
+    "name": "JOKERWAL BROTHERS Temple Jhumka Earrings ( Set of 1 )",
+    "category": "earrings",
+    "metal": "gold",
+    "style": "traditional",
+    "price": 179,
+    "occasions": [
+      "festive",
+      "wedding"
+    ],
+    "necklines": [],
+    "weight": "medium",
+    "design": "plain",
+    "image": "/static/products/SD651081498311.jpg"
+  },
+  {
+    "id": "SD655232127258",
+    "name": "DR Fashion Statement Jhumka Earrings ( Set of 1 )",
+    "category": "earrings",
+    "metal": "gold",
+    "style": "modern",
+    "price": 177,
+    "occasions": [
+      "festive",
+      "party"
+    ],
+    "necklines": [],
+    "weight": "medium",
+    "design": "plain",
+    "image": "/static/products/SD655232127258.jpg"
+  },
+  {
+    "id": "SD686847290504",
+    "name": "Aarohi Traditional Jhumka Earrings ( Set of 6 )",
+    "category": "earrings",
+    "metal": "gold",
+    "style": "traditional",
+    "price": 293,
+    "occasions": [
+      "festive",
+      "wedding"
+    ],
+    "necklines": [],
+    "weight": "medium",
+    "design": "plain",
+    "image": "/static/products/SD686847290504.jpg"
+  },
+  {
+    "id": "SD674301358700",
+    "name": "The znb Traditional Jhumka Earrings ( Set of 1 )",
+    "category": "earrings",
+    "metal": "gold",
+    "style": "traditional",
+    "price": 198,
+    "occasions": [
+      "festive",
+      "wedding"
+    ],
+    "necklines": [],
+    "weight": "medium",
+    "design": "plain",
+    "image": "/static/products/SD674301358700.jpg"
+  },
+  {
+    "id": "SD624132665812",
+    "name": "Sarhana jewels Traditional Jhumka Earrings ( Set of 1 )",
+    "category": "earrings",
+    "metal": "gold",
+    "style": "traditional",
+    "price": 246,
+    "occasions": [
+      "festive",
+      "wedding"
+    ],
+    "necklines": [],
+    "weight": "medium",
+    "design": "plain",
+    "image": "/static/products/SD624132665812.jpg"
+  },
+  {
+    "id": "SD5764608158183489639",
+    "name": "Valentine Initial '' M '' Letter in heart ring alphabet for women and Girls",
+    "category": "ring",
+    "metal": "gold",
+    "style": "modern",
+    "price": 316,
+    "occasions": [
+      "festive",
+      "party"
+    ],
+    "necklines": [],
+    "weight": "medium",
+    "design": "plain",
+    "image": "/static/products/SD5764608158183489639.jpg"
+  },
+  {
+    "id": "SD5764608151551553918",
+    "name": "JAITU JEWELS Multicolor Rings ( Pack of 1 )",
+    "category": "ring",
+    "metal": "gold",
+    "style": "modern",
+    "price": 227,
+    "occasions": [
+      "festive",
+      "party"
+    ],
+    "necklines": [],
+    "weight": "medium",
+    "design": "plain",
+    "image": "/static/products/SD5764608151551553918.jpg"
+  },
+  {
+    "id": "SD678453264570",
+    "name": "Thrillz Gold Rings ( Pack of 8 )",
+    "category": "ring",
+    "metal": "gold",
+    "style": "modern",
+    "price": 202,
+    "occasions": [
+      "festive",
+      "party"
+    ],
+    "necklines": [],
+    "weight": "medium",
+    "design": "plain",
+    "image": "/static/products/SD678453264570.jpg"
+  },
+  {
+    "id": "SD634360567375",
+    "name": "Gigev Gold Rings ( Pack of 2 )",
+    "category": "ring",
+    "metal": "gold",
+    "style": "modern",
+    "price": 120,
+    "occasions": [
+      "festive",
+      "party"
+    ],
+    "necklines": [],
+    "weight": "medium",
+    "design": "plain",
+    "image": "/static/products/SD634360567375.jpg"
+  },
+  {
+    "id": "SD6917529676082642504",
+    "name": "JAITU JEWELS Golden Rings ( Pack of 1 )",
+    "category": "ring",
+    "metal": "gold",
+    "style": "modern",
+    "price": 225,
+    "occasions": [
+      "festive",
+      "party"
+    ],
+    "necklines": [],
+    "weight": "medium",
+    "design": "plain",
+    "image": "/static/products/SD6917529676082642504.jpg"
+  },
+  {
+    "id": "SD665756898507",
+    "name": "Apnisha Gold Rings ( Pack of 1 )",
+    "category": "ring",
+    "metal": "gold",
+    "style": "modern",
+    "price": 200,
+    "occasions": [
+      "festive",
+      "party"
+    ],
+    "necklines": [],
+    "weight": "medium",
+    "design": "plain",
+    "image": "/static/products/SD665756898507.jpg"
+  },
+  {
+    "id": "SD674247785106",
+    "name": "Gigev Gold Rings ( Pack of 7 )",
+    "category": "ring",
+    "metal": "gold",
+    "style": "modern",
+    "price": 217,
+    "occasions": [
+      "festive",
+      "party"
+    ],
+    "necklines": [],
+    "weight": "medium",
+    "design": "plain",
+    "image": "/static/products/SD674247785106.jpg"
+  },
+  {
+    "id": "SD646848109009",
+    "name": "ZEELLO Gold Plated Floral CZ Adjustable Ring | Wedding & Party Wear Jewellery ( Pack of 1 ",
+    "category": "ring",
+    "metal": "gold",
+    "style": "modern",
+    "price": 198,
+    "occasions": [
+      "wedding",
+      "party",
+      "festive"
+    ],
+    "necklines": [],
+    "weight": "medium",
+    "design": "plain",
+    "image": "/static/products/SD646848109009.jpg"
+  },
+  {
+    "id": "SD625733543993",
+    "name": "ZEELLO Gold Plated Pink CZ Stone Vanki Ring | Traditional South Indian Jewellery ( Pack of",
+    "category": "ring",
+    "metal": "gold",
+    "style": "traditional",
+    "price": 287,
+    "occasions": [
+      "festive",
+      "wedding"
+    ],
+    "necklines": [],
+    "weight": "medium",
+    "design": "plain",
+    "image": "/static/products/SD625733543993.jpg"
+  },
+  {
+    "id": "SD658293991367",
+    "name": "BALAJIGOLD Golden Rings ( Pack of 1 )",
+    "category": "ring",
+    "metal": "gold",
+    "style": "modern",
+    "price": 374,
+    "occasions": [
+      "festive",
+      "party"
+    ],
+    "necklines": [],
+    "weight": "medium",
+    "design": "plain",
+    "image": "/static/products/SD658293991367.jpg"
+  },
+  {
+    "id": "SD653792401755",
+    "name": "Gigev Gold Rings ( Pack of 2 )",
+    "category": "ring",
+    "metal": "gold",
+    "style": "modern",
+    "price": 120,
+    "occasions": [
+      "festive",
+      "party"
+    ],
+    "necklines": [],
+    "weight": "medium",
+    "design": "plain",
+    "image": "/static/products/SD653792401755.jpg"
+  },
+  {
+    "id": "SD650610810229",
+    "name": "BALAJIGOLD Golden Rings ( Pack of 1 )",
+    "category": "ring",
+    "metal": "gold",
+    "style": "modern",
+    "price": 374,
+    "occasions": [
+      "festive",
+      "party"
+    ],
+    "necklines": [],
+    "weight": "medium",
+    "design": "plain",
+    "image": "/static/products/SD650610810229.jpg"
+  },
+  {
+    "id": "SD656692200854",
+    "name": "weroxa Gold Rings ( Pack of 15 )",
+    "category": "ring",
+    "metal": "gold",
+    "style": "modern",
+    "price": 325,
+    "occasions": [
+      "festive",
+      "party"
+    ],
+    "necklines": [],
+    "weight": "medium",
+    "design": "plain",
+    "image": "/static/products/SD656692200854.jpg"
+  },
+  {
+    "id": "SD636947256758",
+    "name": "Gigev Gold Rings ( Pack of 2 )",
+    "category": "ring",
+    "metal": "gold",
+    "style": "modern",
+    "price": 120,
+    "occasions": [
+      "festive",
+      "party"
+    ],
+    "necklines": [],
+    "weight": "medium",
+    "design": "plain",
+    "image": "/static/products/SD636947256758.jpg"
+  },
+  {
+    "id": "SD640420290300",
+    "name": "weroxa Gold Rings ( Pack of 7 )",
+    "category": "ring",
+    "metal": "gold",
+    "style": "modern",
+    "price": 247,
+    "occasions": [
+      "festive",
+      "party"
+    ],
+    "necklines": [],
+    "weight": "medium",
+    "design": "plain",
+    "image": "/static/products/SD640420290300.jpg"
+  },
+  {
+    "id": "SD651822158651",
+    "name": "Gigev Gold Rings ( Pack of 2 )",
+    "category": "ring",
+    "metal": "gold",
+    "style": "modern",
+    "price": 177,
+    "occasions": [
+      "festive",
+      "party"
+    ],
+    "necklines": [],
+    "weight": "medium",
+    "design": "plain",
+    "image": "/static/products/SD651822158651.jpg"
+  },
+  {
+    "id": "SD657833604206",
+    "name": "ZEELLO South Indian Gold Plated Green Red CZ Vanki Ring | Bridal Finger Ring for Women ( P",
+    "category": "ring",
+    "metal": "gold",
+    "style": "traditional",
+    "price": 326,
+    "occasions": [
+      "wedding",
+      "festive"
+    ],
+    "necklines": [],
+    "weight": "medium",
+    "design": "plain",
+    "image": "/static/products/SD657833604206.jpg"
+  },
+  {
+    "id": "SD621930041726",
+    "name": "Gigev Gold Rings ( Pack of 2 )",
+    "category": "ring",
+    "metal": "gold",
+    "style": "modern",
+    "price": 177,
+    "occasions": [
+      "festive",
+      "party"
+    ],
+    "necklines": [],
+    "weight": "medium",
+    "design": "plain",
+    "image": "/static/products/SD621930041726.jpg"
+  },
+  {
+    "id": "SD648023382863",
+    "name": "FASHION FRILL Rose Gold Rings ( Pack of 1 )",
+    "category": "ring",
+    "metal": "rose_gold",
+    "style": "modern",
+    "price": 243,
+    "occasions": [
+      "festive",
+      "party"
+    ],
+    "necklines": [],
+    "weight": "medium",
+    "design": "plain",
+    "image": "/static/products/SD648023382863.jpg"
+  },
+  {
+    "id": "SD678963773568",
+    "name": "MGSV Gold Rings ( Pack of 1 )",
+    "category": "ring",
+    "metal": "gold",
+    "style": "modern",
+    "price": 210,
+    "occasions": [
+      "festive",
+      "party"
+    ],
+    "necklines": [],
+    "weight": "medium",
+    "design": "plain",
+    "image": "/static/products/SD678963773568.jpg"
+  },
+  {
+    "id": "SD675082800230",
+    "name": "KACY Gold Rings ( Pack of 1 )",
+    "category": "ring",
+    "metal": "gold",
+    "style": "modern",
+    "price": 137,
+    "occasions": [
+      "festive",
+      "party"
+    ],
+    "necklines": [],
+    "weight": "medium",
+    "design": "plain",
+    "image": "/static/products/SD675082800230.jpg"
+  },
+  {
+    "id": "SD6917529684246249458",
+    "name": "Bhagya Lakshmi Women's Pride Traditional AD Stone Ring For Women",
+    "category": "ring",
+    "metal": "gold",
+    "style": "traditional",
+    "price": 227,
+    "occasions": [
+      "festive",
+      "wedding"
+    ],
+    "necklines": [],
+    "weight": "medium",
+    "design": "plain",
+    "image": "/static/products/SD6917529684246249458.jpg"
+  },
+  {
+    "id": "SD657654726186",
+    "name": "BALAJIGOLD Golden Rings ( Pack of 1 )",
+    "category": "ring",
+    "metal": "gold",
+    "style": "modern",
+    "price": 374,
+    "occasions": [
+      "festive",
+      "party"
+    ],
+    "necklines": [],
+    "weight": "medium",
+    "design": "plain",
+    "image": "/static/products/SD657654726186.jpg"
+  },
+  {
+    "id": "SD678428291162",
+    "name": "Gigev Gold Rings ( Pack of 2 )",
+    "category": "ring",
+    "metal": "gold",
+    "style": "modern",
+    "price": 130,
+    "occasions": [
+      "festive",
+      "party"
+    ],
+    "necklines": [],
+    "weight": "medium",
+    "design": "plain",
+    "image": "/static/products/SD678428291162.jpg"
+  },
+  {
+    "id": "SD632493683556",
+    "name": "Gigev Gold Rings ( Pack of 2 )",
+    "category": "ring",
+    "metal": "gold",
+    "style": "modern",
+    "price": 177,
+    "occasions": [
+      "festive",
+      "party"
+    ],
+    "necklines": [],
+    "weight": "medium",
+    "design": "plain",
+    "image": "/static/products/SD632493683556.jpg"
+  },
+  {
+    "id": "SD629749878595",
+    "name": "Gigev Gold Rings ( Pack of 2 )",
+    "category": "ring",
+    "metal": "gold",
+    "style": "modern",
+    "price": 120,
+    "occasions": [
+      "festive",
+      "party"
+    ],
+    "necklines": [],
+    "weight": "medium",
+    "design": "plain",
+    "image": "/static/products/SD629749878595.jpg"
+  },
+  {
+    "id": "SD624504990307",
+    "name": "FASHION FRILL Multicolour Rings ( Pack of 2 )",
+    "category": "ring",
+    "metal": "gold",
+    "style": "modern",
+    "price": 259,
+    "occasions": [
+      "festive",
+      "party"
+    ],
+    "necklines": [],
+    "weight": "medium",
+    "design": "plain",
+    "image": "/static/products/SD624504990307.jpg"
+  },
+  {
+    "id": "SD5764608180779170333",
+    "name": "matoshree- Gold Bracelet (Pack of 1)",
+    "category": "bracelet",
+    "metal": "gold",
+    "style": "modern",
+    "price": 187,
+    "occasions": [
+      "festive",
+      "party"
+    ],
+    "necklines": [],
+    "weight": "medium",
+    "design": "plain",
+    "image": "/static/products/SD5764608180779170333.jpg"
+  },
+  {
+    "id": "SD669169344412",
+    "name": "SOLERA Pink Bracelet ( Pack of 1 )",
+    "category": "bracelet",
+    "metal": "gold",
+    "style": "modern",
+    "price": 324,
+    "occasions": [
+      "festive",
+      "party"
+    ],
+    "necklines": [],
+    "weight": "medium",
+    "design": "plain",
+    "image": "/static/products/SD669169344412.jpg"
+  },
+  {
+    "id": "SD686762476564",
+    "name": "ISUBUCCI. Gold Bracelet ( Pack of 1 )",
+    "category": "bracelet",
+    "metal": "gold",
+    "style": "modern",
+    "price": 227,
+    "occasions": [
+      "festive",
+      "party"
+    ],
+    "necklines": [],
+    "weight": "medium",
+    "design": "plain",
+    "image": "/static/products/SD686762476564.jpg"
+  },
+  {
+    "id": "SD628177166560",
+    "name": "ISUBUCCI. Gold Bracelet ( Pack of 1 )",
+    "category": "bracelet",
+    "metal": "gold",
+    "style": "modern",
+    "price": 177,
+    "occasions": [
+      "festive",
+      "party"
+    ],
+    "necklines": [],
+    "weight": "medium",
+    "design": "plain",
+    "image": "/static/products/SD628177166560.jpg"
+  },
+  {
+    "id": "SD663189254105",
+    "name": "weroxa Gold Bracelet ( Pack of 1 )",
+    "category": "bracelet",
+    "metal": "gold",
+    "style": "modern",
+    "price": 276,
+    "occasions": [
+      "festive",
+      "party"
+    ],
+    "necklines": [],
+    "weight": "medium",
+    "design": "plain",
+    "image": "/static/products/SD663189254105.jpg"
+  },
+  {
+    "id": "SD627445304154",
+    "name": "Shivay Fashion hub Rose Gold Bracelet ( Pack of 1 )",
+    "category": "bracelet",
+    "metal": "rose_gold",
+    "style": "modern",
+    "price": 370,
+    "occasions": [
+      "festive",
+      "party"
+    ],
+    "necklines": [],
+    "weight": "medium",
+    "design": "plain",
+    "image": "/static/products/SD627445304154.jpg"
+  },
+  {
+    "id": "SD638442085230",
+    "name": "Thrillz Gold Bracelet ( Pack of 4 )",
+    "category": "bracelet",
+    "metal": "gold",
+    "style": "modern",
+    "price": 232,
+    "occasions": [
+      "festive",
+      "party"
+    ],
+    "necklines": [],
+    "weight": "medium",
+    "design": "plain",
+    "image": "/static/products/SD638442085230.jpg"
+  },
+  {
+    "id": "SD626033634016",
+    "name": "AARTISAI Yellow Bracelet ( Pack of 1 )",
+    "category": "bracelet",
+    "metal": "gold",
+    "style": "modern",
+    "price": 244,
+    "occasions": [
+      "festive",
+      "party"
+    ],
+    "necklines": [],
+    "weight": "medium",
+    "design": "plain",
+    "image": "/static/products/SD626033634016.jpg"
+  },
+  {
+    "id": "SD623093323425",
+    "name": "Jayveer Crystal Agate Gold Bracelet ( Pack of 1 )",
+    "category": "bracelet",
+    "metal": "gold",
+    "style": "modern",
+    "price": 362,
+    "occasions": [
+      "festive",
+      "party"
+    ],
+    "necklines": [],
+    "weight": "medium",
+    "design": "plain",
+    "image": "/static/products/SD623093323425.jpg"
+  },
+  {
+    "id": "SD637525235802",
+    "name": "FASHION FRILL Gold Bracelet ( Pack of 1 )",
+    "category": "bracelet",
+    "metal": "gold",
+    "style": "modern",
+    "price": 291,
+    "occasions": [
+      "festive",
+      "party"
+    ],
+    "necklines": [],
+    "weight": "medium",
+    "design": "plain",
+    "image": "/static/products/SD637525235802.jpg"
+  },
+  {
+    "id": "SD678625527619",
+    "name": "Spiry Gold Bracelet ( Pack of 1 )",
+    "category": "bracelet",
+    "metal": "gold",
+    "style": "modern",
+    "price": 257,
+    "occasions": [
+      "festive",
+      "party"
+    ],
+    "necklines": [],
+    "weight": "medium",
+    "design": "plain",
+    "image": "/static/products/SD678625527619.jpg"
+  },
+  {
+    "id": "SD619027006142",
+    "name": "MisaCart Pink Bracelet ( Pack of 1 )",
+    "category": "bracelet",
+    "metal": "gold",
+    "style": "modern",
+    "price": 295,
+    "occasions": [
+      "festive",
+      "party"
+    ],
+    "necklines": [],
+    "weight": "medium",
+    "design": "plain",
+    "image": "/static/products/SD619027006142.jpg"
+  },
+  {
+    "id": "SD649372747633",
+    "name": "ISUBUCCI. Gold Bracelet ( Pack of 1 )",
+    "category": "bracelet",
+    "metal": "gold",
+    "style": "modern",
+    "price": 227,
+    "occasions": [
+      "festive",
+      "party"
+    ],
+    "necklines": [],
+    "weight": "medium",
+    "design": "plain",
+    "image": "/static/products/SD649372747633.jpg"
+  },
+  {
+    "id": "SD640992137929",
+    "name": "MGSV Beautiful bracelet latest design special for women and girls",
+    "category": "bracelet",
+    "metal": "gold",
+    "style": "modern",
+    "price": 190,
+    "occasions": [
+      "festive",
+      "party"
+    ],
+    "necklines": [],
+    "weight": "medium",
+    "design": "plain",
+    "image": "/static/products/SD640992137929.jpg"
+  },
+  {
+    "id": "SD625693479508",
+    "name": "weroxa Gold Bracelet ( Pack of 1 )",
+    "category": "bracelet",
+    "metal": "gold",
+    "style": "modern",
+    "price": 276,
+    "occasions": [
+      "festive",
+      "party"
+    ],
+    "necklines": [],
+    "weight": "medium",
+    "design": "plain",
+    "image": "/static/products/SD625693479508.jpg"
+  },
+  {
+    "id": "SD679375134446",
+    "name": "shankhraj mall Gold Bracelet ( Pack of 1 )",
+    "category": "bracelet",
+    "metal": "gold",
+    "style": "modern",
+    "price": 329,
+    "occasions": [
+      "festive",
+      "party"
+    ],
+    "necklines": [],
+    "weight": "medium",
+    "design": "plain",
+    "image": "/static/products/SD679375134446.jpg"
+  },
+  {
+    "id": "SD676510242834",
+    "name": "Murliwala Gold Bracelet ( Pack of 1 )",
+    "category": "bracelet",
+    "metal": "gold",
+    "style": "modern",
+    "price": 168,
+    "occasions": [
+      "festive",
+      "party"
+    ],
+    "necklines": [],
+    "weight": "medium",
+    "design": "plain",
+    "image": "/static/products/SD676510242834.jpg"
+  },
+  {
+    "id": "SD660309912266",
+    "name": "shankhraj mall Rose Gold Bracelet ( Pack of 2 )",
+    "category": "bracelet",
+    "metal": "rose_gold",
+    "style": "modern",
+    "price": 298,
+    "occasions": [
+      "festive",
+      "party"
+    ],
+    "necklines": [],
+    "weight": "medium",
+    "design": "plain",
+    "image": "/static/products/SD660309912266.jpg"
+  },
+  {
+    "id": "SD678485341200",
+    "name": "Thrillz Black Bracelet ( Pack of 2 )",
+    "category": "bracelet",
+    "metal": "gold",
+    "style": "modern",
+    "price": 202,
+    "occasions": [
+      "festive",
+      "party"
+    ],
+    "necklines": [],
+    "weight": "medium",
+    "design": "plain",
+    "image": "/static/products/SD678485341200.jpg"
+  },
+  {
+    "id": "SD674165589890",
+    "name": "CLEO BE BOLD BE YOU Gold Bracelet ( Pack of 1 )",
+    "category": "bracelet",
+    "metal": "gold",
+    "style": "modern",
+    "price": 177,
+    "occasions": [
+      "festive",
+      "party"
+    ],
+    "necklines": [],
+    "weight": "medium",
+    "design": "plain",
+    "image": "/static/products/SD674165589890.jpg"
+  },
+  {
+    "id": "SD686616958836",
+    "name": "Sukkhi Glittery Pearl Gold Plated Peacock Meenakari Austrian Diamond Kada Combo For Women",
+    "category": "bracelet",
+    "metal": "gold",
+    "style": "modern",
+    "price": 152,
+    "occasions": [
+      "festive",
+      "party"
+    ],
+    "necklines": [],
+    "weight": "medium",
+    "design": "gemstone",
+    "image": "/static/products/SD686616958836.jpg",
+    "gem": "pearl"
+  },
+  {
+    "id": "SD8070451154232602142",
+    "name": "Vedhahi Black Bangle Set ( Pack of 16 )",
+    "category": "bracelet",
+    "metal": "gold",
+    "style": "modern",
+    "price": 312,
+    "occasions": [
+      "festive",
+      "party"
+    ],
+    "necklines": [],
+    "weight": "medium",
+    "design": "plain",
+    "image": "/static/products/SD8070451154232602142.jpg"
+  },
+  {
+    "id": "SD637609982629",
+    "name": "Sukkhi Red Bangle Set ( Pack of 1 )",
+    "category": "bracelet",
+    "metal": "gold",
+    "style": "modern",
+    "price": 318,
+    "occasions": [
+      "festive",
+      "party"
+    ],
+    "necklines": [],
+    "weight": "medium",
+    "design": "plain",
+    "image": "/static/products/SD637609982629.jpg"
+  },
+  {
+    "id": "SD665966297763",
+    "name": "Shivay Fashion Gold Bangle Set ( Pack of 1 )",
+    "category": "bracelet",
+    "metal": "gold",
+    "style": "modern",
+    "price": 325,
+    "occasions": [
+      "festive",
+      "party"
+    ],
+    "necklines": [],
+    "weight": "medium",
+    "design": "plain",
+    "image": "/static/products/SD665966297763.jpg"
+  },
+  {
+    "id": "SD628045318889",
+    "name": "New Designe Fancy Bangles Set",
+    "category": "bracelet",
+    "metal": "gold",
+    "style": "modern",
+    "price": 217,
+    "occasions": [
+      "festive",
+      "party"
+    ],
+    "necklines": [],
+    "weight": "medium",
+    "design": "plain",
+    "image": "/static/products/SD628045318889.jpg"
+  },
+  {
+    "id": "SD677459649874",
+    "name": "Samridhi DC Gold Bangle ( Pack of 2 )",
+    "category": "bracelet",
+    "metal": "gold",
+    "style": "modern",
+    "price": 199,
+    "occasions": [
+      "festive",
+      "party"
+    ],
+    "necklines": [],
+    "weight": "medium",
+    "design": "plain",
+    "image": "/static/products/SD677459649874.jpg"
+  },
+  {
+    "id": "SD670817777894",
+    "name": "Shivay Fashion Gold Bangle ( Pack of 1 )",
+    "category": "bracelet",
+    "metal": "gold",
+    "style": "modern",
+    "price": 276,
+    "occasions": [
+      "festive",
+      "party"
+    ],
+    "necklines": [],
+    "weight": "medium",
+    "design": "plain",
+    "image": "/static/products/SD670817777894.jpg"
+  },
+  {
+    "id": "SD677484343014",
+    "name": "Vedhahi Fluorescent Pink Bangle Set ( Pack of 16 )",
+    "category": "bracelet",
+    "metal": "gold",
+    "style": "modern",
+    "price": 303,
+    "occasions": [
+      "festive",
+      "party"
+    ],
+    "necklines": [],
+    "weight": "medium",
+    "design": "plain",
+    "image": "/static/products/SD677484343014.jpg"
+  },
+  {
+    "id": "SD680281415808",
+    "name": "Shivay Fashion Gold Bangle ( Pack of 1 )",
+    "category": "bracelet",
+    "metal": "gold",
+    "style": "modern",
+    "price": 301,
+    "occasions": [
+      "festive",
+      "party"
+    ],
+    "necklines": [],
+    "weight": "medium",
+    "design": "plain",
+    "image": "/static/products/SD680281415808.jpg"
+  },
+  {
+    "id": "SD636007263386",
+    "name": "GURJARI AND GIFT ARTICLE Gold Bangle Set ( Pack of 12 )",
+    "category": "bracelet",
+    "metal": "gold",
+    "style": "modern",
+    "price": 225,
+    "occasions": [
+      "festive",
+      "party"
+    ],
+    "necklines": [],
+    "weight": "medium",
+    "design": "plain",
+    "image": "/static/products/SD636007263386.jpg"
+  },
+  {
+    "id": "SD648325037639",
+    "name": "Vani Enterprise Gold Bangle Set ( Pack of 4 )",
+    "category": "bracelet",
+    "metal": "gold",
+    "style": "modern",
+    "price": 276,
+    "occasions": [
+      "festive",
+      "party"
+    ],
+    "necklines": [],
+    "weight": "medium",
+    "design": "plain",
+    "image": "/static/products/SD648325037639.jpg"
+  },
+  {
+    "id": "SD631419170384",
+    "name": "Shivay Fashion Gold Bangle ( Pack of 1 )",
+    "category": "bracelet",
+    "metal": "gold",
+    "style": "modern",
+    "price": 276,
+    "occasions": [
+      "festive",
+      "party"
+    ],
+    "necklines": [],
+    "weight": "medium",
+    "design": "plain",
+    "image": "/static/products/SD631419170384.jpg"
+  },
+  {
+    "id": "SD623531624144",
+    "name": "Mehpriye Brown Bangle Set ( Pack of 34 )",
+    "category": "bracelet",
+    "metal": "gold",
+    "style": "modern",
+    "price": 318,
+    "occasions": [
+      "festive",
+      "party"
+    ],
+    "necklines": [],
+    "weight": "medium",
+    "design": "plain",
+    "image": "/static/products/SD623531624144.jpg"
+  },
+  {
+    "id": "SD683902374478",
+    "name": "Shivay Fashion Gold Bangle Set ( Pack of 1 )",
+    "category": "bracelet",
+    "metal": "gold",
+    "style": "modern",
+    "price": 275,
+    "occasions": [
+      "festive",
+      "party"
+    ],
+    "necklines": [],
+    "weight": "medium",
+    "design": "plain",
+    "image": "/static/products/SD683902374478.jpg"
+  },
+  {
+    "id": "SD656680139200",
+    "name": "Oxicraft Gold Bangle Set ( Pack of 8 )",
+    "category": "bracelet",
+    "metal": "gold",
+    "style": "modern",
+    "price": 168,
+    "occasions": [
+      "festive",
+      "party"
+    ],
+    "necklines": [],
+    "weight": "medium",
+    "design": "plain",
+    "image": "/static/products/SD656680139200.jpg"
+  },
+  {
+    "id": "SD645273502005",
+    "name": "Vedhahi Pink Bangle Set ( Pack of 16 )",
+    "category": "bracelet",
+    "metal": "gold",
+    "style": "modern",
+    "price": 303,
+    "occasions": [
+      "festive",
+      "party"
+    ],
+    "necklines": [],
+    "weight": "medium",
+    "design": "plain",
+    "image": "/static/products/SD645273502005.jpg"
+  },
+  {
+    "id": "SD637913807538",
+    "name": "Somil Golden Bangle Set ( Pack of 6 )",
+    "category": "bracelet",
+    "metal": "gold",
+    "style": "modern",
+    "price": 200,
+    "occasions": [
+      "festive",
+      "party"
+    ],
+    "necklines": [],
+    "weight": "medium",
+    "design": "plain",
+    "image": "/static/products/SD637913807538.jpg"
+  },
+  {
+    "id": "SD646006372632",
+    "name": "Shivay Fashion Gold 4 Bangles(Set of 2)",
+    "category": "bracelet",
+    "metal": "gold",
+    "style": "modern",
+    "price": 276,
+    "occasions": [
+      "festive",
+      "party"
+    ],
+    "necklines": [],
+    "weight": "medium",
+    "design": "plain",
+    "image": "/static/products/SD646006372632.jpg"
+  },
+  {
+    "id": "SD645205303493",
+    "name": "Samridhi DC Gold Bangle ( Pack of 8 )",
+    "category": "bracelet",
+    "metal": "gold",
+    "style": "modern",
+    "price": 199,
+    "occasions": [
+      "festive",
+      "party"
+    ],
+    "necklines": [],
+    "weight": "medium",
+    "design": "plain",
+    "image": "/static/products/SD645205303493.jpg"
+  },
+  {
+    "id": "SD683573176486",
+    "name": "Shivay Fashion Gold Bangle Set ( Pack of 1 )",
+    "category": "bracelet",
+    "metal": "gold",
+    "style": "modern",
+    "price": 276,
+    "occasions": [
+      "festive",
+      "party"
+    ],
+    "necklines": [],
+    "weight": "medium",
+    "design": "plain",
+    "image": "/static/products/SD683573176486.jpg"
+  },
+  {
+    "id": "SD680608593824",
+    "name": "Shivay Fashion Gold Bangle Set ( Pack of 1 )",
+    "category": "bracelet",
+    "metal": "gold",
+    "style": "modern",
+    "price": 286,
+    "occasions": [
+      "festive",
+      "party"
+    ],
+    "necklines": [],
+    "weight": "medium",
+    "design": "plain",
+    "image": "/static/products/SD680608593824.jpg"
+  },
+  {
+    "id": "SD6917529690903835879",
+    "name": "SWARA BANGLES Beige Bangle Set ( Pack of 4 )",
+    "category": "bracelet",
+    "metal": "gold",
+    "style": "modern",
+    "price": 227,
+    "occasions": [
+      "festive",
+      "party"
+    ],
+    "necklines": [],
+    "weight": "medium",
+    "design": "plain",
+    "image": "/static/products/SD6917529690903835879.jpg"
+  },
+  {
+    "id": "SD5764608208315102620",
+    "name": "Kanabar Corporation Red Bangle Set ( Pack of 4 )",
+    "category": "bracelet",
+    "metal": "gold",
+    "style": "modern",
+    "price": 252,
+    "occasions": [
+      "festive",
+      "party"
+    ],
+    "necklines": [],
+    "weight": "medium",
+    "design": "plain",
+    "image": "/static/products/SD5764608208315102620.jpg"
+  },
+  {
+    "id": "SD667786936332",
+    "name": "Shivay Fashion Gold Bangle Set ( Pack of 1 )",
+    "category": "bracelet",
+    "metal": "gold",
+    "style": "modern",
+    "price": 280,
+    "occasions": [
+      "festive",
+      "party"
+    ],
+    "necklines": [],
+    "weight": "medium",
+    "design": "plain",
+    "image": "/static/products/SD667786936332.jpg"
+  },
+  {
+    "id": "SD5764608180426124777",
+    "name": "movetechgadgets Golden Bangle Set ( Pack of 8 )",
+    "category": "bracelet",
+    "metal": "gold",
+    "style": "modern",
+    "price": 208,
+    "occasions": [
+      "festive",
+      "party"
+    ],
+    "necklines": [],
+    "weight": "medium",
+    "design": "plain",
+    "image": "/static/products/SD5764608180426124777.jpg"
+  },
+  {
+    "id": "SD663325904188",
+    "name": "KEWAI Gold Bangle Set ( Pack of 1 )",
+    "category": "bracelet",
+    "metal": "gold",
+    "style": "modern",
+    "price": 193,
+    "occasions": [
+      "festive",
+      "party"
+    ],
+    "necklines": [],
+    "weight": "medium",
+    "design": "plain",
+    "image": "/static/products/SD663325904188.jpg"
+  },
+  {
+    "id": "SD633642503761",
+    "name": "Shivay Fashion Gold Bangle Set ( Pack of 1 )",
+    "category": "bracelet",
+    "metal": "gold",
+    "style": "modern",
+    "price": 276,
+    "occasions": [
+      "festive",
+      "party"
+    ],
+    "necklines": [],
+    "weight": "medium",
+    "design": "plain",
+    "image": "/static/products/SD633642503761.jpg"
+  },
+  {
+    "id": "SD658819548798",
+    "name": "Sukkhi Multicolor Bangle Set ( Pack of 4 )",
+    "category": "bracelet",
+    "metal": "gold",
+    "style": "modern",
+    "price": 256,
+    "occasions": [
+      "festive",
+      "party"
+    ],
+    "necklines": [],
+    "weight": "medium",
+    "design": "plain",
+    "image": "/static/products/SD658819548798.jpg"
+  },
+  {
+    "id": "SD633209351701",
+    "name": "Bhagya Lakshmi Gold Bangle Set ( Pack of 1 )",
+    "category": "bracelet",
+    "metal": "gold",
+    "style": "modern",
+    "price": 256,
+    "occasions": [
+      "festive",
+      "party"
+    ],
+    "necklines": [],
+    "weight": "medium",
+    "design": "plain",
+    "image": "/static/products/SD633209351701.jpg"
+  },
+  {
+    "id": "SD629191220171",
+    "name": "Sukkhi Multicolor Bangle Set ( Pack of 4 )",
+    "category": "bracelet",
+    "metal": "gold",
+    "style": "modern",
+    "price": 278,
+    "occasions": [
+      "festive",
+      "party"
+    ],
+    "necklines": [],
+    "weight": "medium",
+    "design": "plain",
+    "image": "/static/products/SD629191220171.jpg"
+  },
+  {
+    "id": "SD684537631963",
+    "name": "Samridhi DC Gold Bangle Set ( Pack of 4 )",
+    "category": "bracelet",
+    "metal": "gold",
+    "style": "modern",
+    "price": 199,
+    "occasions": [
+      "festive",
+      "party"
+    ],
+    "necklines": [],
+    "weight": "medium",
+    "design": "plain",
+    "image": "/static/products/SD684537631963.jpg"
+  },
+  {
+    "id": "SD670448388831",
+    "name": "empire jewellerys Gold Bangle Set ( Pack of 4 )",
+    "category": "bracelet",
+    "metal": "gold",
+    "style": "modern",
+    "price": 276,
+    "occasions": [
+      "festive",
+      "party"
+    ],
+    "necklines": [],
+    "weight": "medium",
+    "design": "plain",
+    "image": "/static/products/SD670448388831.jpg"
+  }
+]
